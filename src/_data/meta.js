@@ -43,12 +43,14 @@ export const author = {
       "https://bsky.app/profile/aila.social",
       "https://www.linkedin.com/company/american-indian-law-alliance",
       "https://x.com/ailanyc",
-      "https://www.youtube.com/@aila-ngo"
+      "https://www.youtube.com/@aila-ngo",
+      "https://social.lol/@aila"
     ]
   }
 };
 export const links = {
-  lakeback: 'https://lakeback.org'
+  lakeback: 'https://lakeback.org',
+  mastodon: 'https://social.lol/@aila'
 };
 // The licence for the podcast's content (the code's licence is in LICENSE). The footer reads this.
 export const license = {

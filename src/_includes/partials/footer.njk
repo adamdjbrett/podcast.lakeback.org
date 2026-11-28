@@ -13,6 +13,7 @@
         {# the publisher's h-card #}
         <span class="h-card">&copy; {% year %} <a class="p-name p-org u-url no-indicator" rel="me" href="{{ meta.author.website }}">{{ meta.author.name }}</a><a class="u-url u-uid" href="{{ meta.url }}/" hidden>{{ meta.author.name }}</a><a class="u-email" href="mailto:{{ meta.author.email }}" hidden>{{ meta.author.email }}</a></span>
         <a class="no-indicator" href="{{ meta.links.lakeback }}">{{ meta.links.lakeback | host }}</a>
+        <a class="no-indicator" rel="me" href="{{ meta.links.mastodon }}">Mastodon</a>
         {% for item in navigation.bottom %}
           <a href="{{ item.url }}" {{ helpers.getLinkActiveState(item.url, page.url) | safe }}>{{ item.text }}</a>
         {% endfor %}
