@@ -15,7 +15,8 @@
 <link rel="canonical" href="{{ canonical }}" />
 <link rel="author" href="{{ meta.author.website }}" />
 <link rel="me" href="{{ meta.author.website }}" />
-<link rel="human-json" href="/humans.json" />
+{% for u in meta.author.organization.sameAs %}<link rel="me" href="{{ u }}" />
+{% endfor %}<link rel="human-json" href="/humans.json" />
 
 <meta property="og:url" content="{{ canonical }}" />
 <meta property="og:type" content="{{ 'article' if isEpisode else 'website' }}" />
