@@ -1,5 +1,7 @@
 # Healing the Sacred (v2)
 
+[![Cloudflare Workers build](https://cloudflare-build-badge.xeffen25.com/adamdjbrett/podcast.lakeback.org/status.svg)](https://github.com/adamdjbrett/podcast.lakeback.org/commits/main)
+
 Podcast site for the American Indian Law Alliance, at `https://podcast.lakeback.org`.
 Built on [eleventy-excellent](https://github.com/madrilene/eleventy-excellent), the same starter as its sister site [aila.ngo](https://www.aila.ngo): Eleventy 3, Nunjucks, CUBE CSS; the design tokens are plain CSS custom properties (Tailwind was removed once the design settled).
 
