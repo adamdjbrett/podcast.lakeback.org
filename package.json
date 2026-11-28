@@ -20,7 +20,8 @@
   },
   "dependencies": {
     "@11ty/eleventy": "^3.1.6",
-    "@11ty/is-land": "^4.0.1"
+    "@11ty/is-land": "^4.0.1",
+    "eleventy-plugin-typst-images": "2.3.0"
   },
   "devDependencies": {
     "esbuild": "^0.28.0",

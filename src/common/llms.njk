@@ -1,0 +1,42 @@
+---
+permalink: /llms.txt
+---
+{#- https://llmstxt.org: plain Markdown, so every value is `safe` (autoescape would print &#39; and &amp;). -#}
+{%- set a = meta.article -%}
+# {{ meta.siteName | safe }}
+
+> {{ meta.podcast.description | safe }}
+
+{{ meta.siteName | safe }}: {{ meta.siteSubtitle | safe }}. Published by the [{{ meta.author.name | safe }}]({{ meta.author.website }}); the content is licensed under [{{ meta.license.name }}]({{ meta.license.url }}). The podcast takes its name from the article "[{{ a.title | safe }}]({{ a.url }})" by Adam DJ Brett and Betty Lyons Hill, *{{ a.journal.name }}* {{ a.journal.volume }}, no. {{ a.journal.issue }} ({{ a.year }}), [doi:{{ a.doi }}](https://doi.org/{{ a.doi }}). Podcast apps subscribe to the RSS feed hosted by Buzzsprout: {{ meta.podcast.buzzsprout.feed }}
+
+## Episodes
+{% for e in collections.episodes | sort(false, true, 'data.episode') %}
+- [Episode {{ e.data.episode }}: {{ e.data.title | safe }}]({{ meta.url }}{{ e.url }}): {{ e.data.description | safe }}
+{%- if e.data.transcript %}
+- [Episode {{ e.data.episode }} transcript]({{ meta.url }}{{ e.data.transcript }}): The full text of the episode as a web page.
+{%- endif %}
+{%- endfor %}
+{% if meta.curriculumGuide.published %}
+## Curriculum guide
+{% for p in collections.all %}{% if p.url == '/course/' %}
+- [{{ p.data.title | safe }}]({{ meta.url }}{{ p.url }}): {{ p.data.description | safe }}
+{%- endif %}{% endfor %}
+- [Curriculum guide (PDF)]({{ meta.url }}{{ meta.curriculumGuide.pdf }}): The whole guide as one printable file.
+{%- for s in meta.guideSections %}
+- [{{ s.title | safe }}]({{ meta.url }}{{ s.url }})
+{%- endfor %}
+{% endif %}
+## About
+{% for u in ['/about/', '/colophon/', '/contact/', '/land/', '/subscribe/'] %}{% for p in collections.all %}{% if p.url == u %}
+- [{{ p.data.title | safe }}]({{ meta.url }}{{ p.url }}){% if p.data.description %}: {{ p.data.description | safe }}{% endif %}
+{%- endif %}{% endfor %}{% endfor %}
+{%- for b in collections.bios | sort(false, true, 'data.name') %}
+- [{{ b.data.name | safe }}]({{ meta.url }}{{ b.url }}): {{ b.data.bio | safe }}
+{%- endfor %}
+
+## Optional
+{% for feed in meta.feeds %}
+- [{{ feed.title }}]({{ meta.url }}{{ feed.url }}): {{ feed.note }}
+{%- endfor %}
+- [Sitemap]({{ meta.url }}/sitemap.xml)
+- [humans.txt]({{ meta.url }}/humans.txt)

@@ -1,5 +1,10 @@
-{# Built by meta.jsonLd in src/_data/meta.js: WebSite, PodcastSeries and Organization on every page, plus PodcastEpisode on episodes. #}
-{% set ldEpisode = {url: page.url, title: title, description: description, date: page.date, episode: episode, host: host, guests: guests, tags: tags, audio: audio, bios: collections.bios} if layout == 'episode' %}
+{# Built by meta.jsonLd in src/_data/meta.js: WebSite, PodcastSeries, Organization, the companion article and the course on every page,
+   a BreadcrumbList off the home page, and PodcastEpisode, LearningResource or ProfilePage on episode, course and bio pages. #}
+{% set ldPage = {
+  url: page.url, layout: layout, title: title, description: description,
+  date: page.date, episode: episode, host: host, guests: guests, tags: tags, audio: audio, duration: duration, transcript: transcript, bios: collections.bios,
+  name: name, bio: bio, avatar: avatar, links: links, affiliation: affiliation, jobTitle: jobTitle
+} %}
 <script type="application/ld+json">
-  {{ meta.jsonLd(meta, ldEpisode, collections.episodes) | safe }}
+  {{ meta.jsonLd(meta, ldPage, collections.episodes, collections.all) | safe }}
 </script>

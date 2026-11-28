@@ -30,6 +30,10 @@ export default {
     },
     courseSection: data => guideSections.find(({slug}) => slug === data.page.fileSlug),
     title: data => data.courseSection?.title || 'Curriculum Guide',
+    // <title> and og:title: "Series Details" or "Curriculum Guide" alone says nothing in a search result
+    headTitle: data => data.courseSection
+      ? `${data.courseSection.title} | Healing the Sacred Curriculum Guide`
+      : 'Healing the Sacred Curriculum Guide: Discussion Questions and Resources for All Eleven Episodes',
     description: data => data.courseSection
       ? `Teaching notes, discussion questions, and additional resources: ${data.courseSection.title}.`
       : 'A teaching companion to the Healing the Sacred podcast. For each of the eleven episodes it gives a description, five discussion questions, and additional resources.',

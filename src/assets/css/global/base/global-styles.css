@@ -113,3 +113,8 @@ a:not([class]):hover {
 [hidden] {
   display: none !important;
 }
+
+/* the decoy subdomain in {% email %} links (src/_config/shortcodes/email.js) */
+a.email-enc span {
+  display: none;
+}

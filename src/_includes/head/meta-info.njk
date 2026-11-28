@@ -8,6 +8,7 @@
 {% set isoDate = page.date | isoDate if isEpisode %}
 
 <meta name="description" content="{{ metaDescription }}" />
+{% if robots %}<meta name="robots" content="{{ robots }}" />{% endif %}
 <meta name="theme-color" content="{{ meta.themeDark }}" media="(prefers-color-scheme: dark)" />
 <meta name="theme-color" content="{{ meta.themeLight }}" media="(prefers-color-scheme: light)" />
 <meta name="generator" content="{{ eleventy.generator }}" />
@@ -20,15 +21,29 @@
 
 <meta property="og:url" content="{{ canonical }}" />
 <meta property="og:type" content="{{ 'article' if isEpisode else 'website' }}" />
-<meta property="og:title" content="{{ metaTitle }}" />
-<meta property="og:image" content="{{ meta.url }}{{ image or meta.opengraph_default }}" />
+<meta property="og:title" content="{{ headTitle or metaTitle }}" />
+{# The page's 1200x630 card (Typst, src/_typst/og.typ); front matter `image` replaces it. The square cover art follows as the second image. #}
+{% set cardPath %}{% ogCard %}{% endset %}
+{% set cardUrl = meta.url + (image or cardPath) %}
+{% set cardAlt = 'Social card: ' + metaTitle + '. The Healing the Sacred cover art is at left.' %}
+<meta property="og:image" content="{{ cardUrl }}" />
+{% if not image %}
+  <meta property="og:image:type" content="image/jpeg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="{{ cardAlt }}" />
+{% endif %}
+<meta property="og:image" content="{{ meta.url }}{{ meta.cover }}" />
+<meta property="og:image:type" content="image/jpeg" />
+<meta property="og:image:width" content="3000" />
+<meta property="og:image:height" content="3000" />
 <meta property="og:image:alt" content="{{ meta.opengraph_default_alt }}" />
-<meta property="og:image:width" content="1200" />
-<meta property="og:image:height" content="1200" />
 <meta property="og:description" content="{{ metaDescription }}" />
 <meta property="og:site_name" content="{{ meta.siteName }}" />
 <meta property="og:locale" content="{{ meta.locale }}" />
 <meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="{{ cardUrl }}" />
+{% if not image %}<meta name="twitter:image:alt" content="{{ cardAlt }}" />{% endif %}
 
 {# Dublin Core, on every page #}
 <link rel="schema.DC" href="http://purl.org/dc/elements/1.1/" />
@@ -106,7 +121,7 @@
 {% endif %}
 
 {% for feed in meta.feeds %}
-  <link rel="alternate" type="{{ feed.type }}" title="{{ meta.siteName }}: {{ feed.title }}" href="{{ feed.url }}" />
+  <link rel="alternate" type="{{ feed.type }}" title="{{ meta.siteName }}: {{ feed.title }}" href="{{ feed.alternate or feed.url }}" />
 {% endfor %}
 <link rel="icon" type="image/webp" href="/favicon.webp" />
 <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />

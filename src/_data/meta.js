@@ -1,4 +1,5 @@
 import guideCitation from './guideCitation.js'; // the curriculum guide's title and authors for the JSON-LD
+import courseData from '../pages/course/course.11tydata.js'; // guideSections (the /course/<section>/ pages) and the index description
 
 // The production address is fixed: the canonical URLs and the podcast feed must never carry a preview hostname.
 export const productionUrl = 'https://podcast.lakeback.org';
@@ -67,7 +68,6 @@ export const curriculumGuide = {
 export const themeLight = '#c9dfe0'; // meta theme-color, close to the light page colour
 export const themeDark = '#0f2a30'; // meta theme-color, close to the dark page colour
 export const cover = '/assets/images/template/cover-3000.jpg'; // podcast feed artwork
-export const opengraph_default = '/assets/images/template/cover-1200.webp';
 export const opengraph_default_alt =
   'Healing the Sacred: Restoring Onondaga Lake through Story, Ceremony, and Public Scholarship, lettered in gold over fish and an eel swimming through the teal water of Onondaga Lake.';
 export const podcast = {
@@ -128,7 +128,8 @@ export const themeSwitch = {
 
 // Every feed, in one place: the head's alternate links, the Subscribe page and humans.txt all loop over this.
 export const feeds = [
-  {title: 'Podcast RSS', url: podcast.feed, type: 'application/rss+xml', note: 'For podcast apps: carries the audio.'},
+  // alternate: the head's <link rel="alternate"> points crawlers and apps at the hosted feed, not this copy
+  {title: 'Podcast RSS', url: podcast.feed, alternate: podcast.buzzsprout.feed, type: 'application/rss+xml', note: 'For podcast apps: carries the audio.'},
   {title: 'Atom', url: '/feed/feed.xml', type: 'application/atom+xml', note: 'For feed readers.'},
   {title: 'JSON Feed', url: '/feed/feed.json', type: 'application/feed+json', note: 'For feed readers.'},
   {title: 'twtxt', url: '/feed/twtxt.txt', type: 'text/plain', note: 'For twtxt clients.'}
@@ -153,19 +154,52 @@ export const sortName = name => {
 // JSON-LD keyword for a front-matter tag: hyphens become spaces, except where that loses spelling.
 const keyword = tag => ({'womens-rights': "women's rights"})[tag] || tag.replace(/-/g, ' ');
 
+const seconds = d => String(d).split(':').reduce((t, n) => t * 60 + Number(n), 0); // "29:38" or "1:02:03"
+/** "29:38" -> "PT29M38S", "1:02:03" -> "PT1H2M3S"; a number is taken as seconds. undefined when empty. */
+export const isoDuration = d => {
+  if (!d) return undefined;
+  const s = typeof d === 'number' ? d : seconds(d);
+  const [h, mi, sec] = [Math.floor(s / 3600), Math.floor((s % 3600) / 60), s % 60];
+  return `PT${h ? `${h}H` : ''}${mi ? `${mi}M` : ''}${sec || !(h || mi) ? `${sec}S` : ''}`;
+};
+
+// The article the podcast takes its name from (/about/), as on its JMU Scholarly Commons page (DOI from its citation_doi). No page numbers: the page gives none.
+// The JSON-LD and /llms.txt read this; authors are bio file names in byline order (Brett, Syracuse University; Hill, AILA).
+export const article = {
+  doi: '10.62365/2576-0955.1133',
+  title: 'Healing the Sacred: The Fight to Restore Onondaga Lake and Honor Indigenous Land',
+  url: 'https://commons.lib.jmu.edu/ijr/vol9/iss1/2/',
+  pdf: 'https://commons.lib.jmu.edu/cgi/viewcontent.cgi?article=1133&context=ijr',
+  license: 'https://creativecommons.org/licenses/by-nc-sa/4.0/',
+  year: '2026',
+  authors: ['adam-dj-brett', 'betty-lyons-hill'],
+  journal: {name: 'International Journal on Responsibility', issn: '2576-0955', url: 'https://commons.lib.jmu.edu/ijr/', volume: '9', issue: '1'}
+};
+
+// The course sections in guide order, for /llms.txt (the course pages get them from their directory data).
+export const guideSections = courseData.guideSections;
+
 /**
- * JSON-LD for every page: the website, the podcast and AILA, linked by @id, plus the episode on episode pages.
+ * JSON-LD for every page, one graph linked by @id: the website, the podcast, AILA, the companion article and (while the guide
+ * is published) the course on every page; a BreadcrumbList on every page but home; plus the PodcastEpisode, the course
+ * section's LearningResource or the bio's ProfilePage on those pages.
  * Takes meta as an argument (head/schema.njk passes it) so tests can render with overridden values.
- * `ep` is {url, title, description, date, episode, host, guests, tags, audio, bios} on episode pages.
- * `episodes` is collections.episodes: the series' hasPart, dates and keywords.
+ * `p` is the page as head/schema.njk builds it: {url, layout, title, description} plus the front matter the page nodes read.
+ * `episodes` is collections.episodes: the series' hasPart, dates, keywords and run time. `pages` is collections.all: breadcrumb names.
  * lakeback.org copies the built PodcastSeries node into its _data/podcastSeries.json; rerun that export after changing it.
  */
-export const jsonLd = (m, ep, episodes = []) => {
+export const jsonLd = (m, p = {url: '/'}, episodes = [], pages = []) => {
   const home = `${m.url}/`;
-  const ids = {site: `${home}#website`, podcast: `${home}#podcast`, org: `${m.author.website.replace(/\/$/, '')}/#organization`};
+  const page = m.url + p.url;
+  const ids = {
+    site: `${home}#website`, podcast: `${home}#podcast`, org: `${m.author.website.replace(/\/$/, '')}/#organization`,
+    article: `https://doi.org/${article.doi}`, course: `${home}course/#course`
+  };
   const ref = id => ({'@id': id});
   const ymd = d => d && new Date(d).toISOString().slice(0, 10); // shared by the episode node and the hasPart stubs
   const bioId = slug => `${home}bios/${slug}/#person`;
+  const episodeId = e => `${m.url}${e.url}#episode`;
+  const pdf = url => ({'@type': 'MediaObject', contentUrl: url, encodingFormat: 'application/pdf'});
   const person = c =>
     c.bio
       ? {'@type': 'Person', '@id': bioId(c.bio), name: c.name, alternateName: c.alternateName, sameAs: c.sameAs, url: `${home}bios/${c.bio}/`}
@@ -176,14 +210,16 @@ export const jsonLd = (m, ep, episodes = []) => {
     return list.length ? list : undefined;
   };
   const sorted = [...episodes].sort((a, b) => a.data.episode - b.data.episode);
+  const byNumber = n => sorted.find(e => e.data.episode === Number(n));
   const parts = sorted.map(e => ({
-    '@type': 'PodcastEpisode', '@id': `${m.url}${e.url}#episode`, url: m.url + e.url,
+    '@type': 'PodcastEpisode', '@id': episodeId(e), url: m.url + e.url,
     name: e.data.title, episodeNumber: e.data.episode, datePublished: ymd(e.date)
   }));
   const dates = parts.map(p => p.datePublished).sort();
   const tags = [...new Set(sorted.flatMap(e => e.data.tags || []))].map(keyword);
   const lake = 'http://www.wikidata.org/entity/Q3825751'; // Onondaga Lake
-  const hosts = [ref(bioId('adam-dj-brett')), ref(bioId('betty-lyons-hill'))]; // authors of the article and the guide
+  const showCourse = m.curriculumGuide.published || p.layout === 'course'; // dev renders unpublished course pages too
+  const j = article.journal;
   const graph = [
     {
       '@type': 'WebSite', '@id': ids.site, url: home, name: m.siteName, description: m.siteDescription,
@@ -217,40 +253,95 @@ export const jsonLd = (m, ep, episodes = []) => {
       },
       copyrightHolder: ref(ids.org), copyrightYear: dates[0] && Number(dates[0].slice(0, 4)), license: m.license.url,
       isAccessibleForFree: true, accessMode: ['auditory'], accessibilityFeature: ['transcript'],
-      // the article the podcast takes its name from (/about/); DOI from the JMU page's citation_doi
-      isBasedOn: {
-        '@type': 'ScholarlyArticle', '@id': 'https://doi.org/10.62365/2576-0955.1133',
-        name: 'Healing the Sacred: The Fight to Restore Onondaga Lake and Honor Indigenous Land',
-        url: 'https://commons.lib.jmu.edu/ijr/vol9/iss1/2/', author: hosts
-      },
-      subjectOf: m.curriculumGuide.published
-        ? {
-            '@type': 'LearningResource', name: guideCitation.title, url: m.url + guideCitation.url,
-            author: guideCitation.authors.map(a => ref(`${m.url}${a.url}#person`)),
-            encoding: {'@type': 'MediaObject', contentUrl: m.url + m.curriculumGuide.pdf, encodingFormat: 'application/pdf'}
-          }
-        : undefined,
+      isBasedOn: ref(ids.article),
+      subjectOf: m.curriculumGuide.published ? ref(ids.course) : undefined,
       // A limited series: start and end dates plus the closed list of episodes.
       datePublished: dates[0], startDate: dates[0], endDate: dates.at(-1),
       hasPart: parts.length ? parts : undefined
     },
-    {'@type': 'Organization', '@id': ids.org, ...m.author.organization}
+    {'@type': 'Organization', '@id': ids.org, ...m.author.organization},
+    {
+      '@type': 'ScholarlyArticle', '@id': ids.article, name: article.title, url: article.url, sameAs: ids.article,
+      identifier: {'@type': 'PropertyValue', propertyID: 'DOI', value: article.doi},
+      author: article.authors.map(a => ref(bioId(a))), datePublished: article.year, license: article.license,
+      encoding: pdf(article.pdf),
+      isPartOf: {
+        '@type': 'PublicationIssue', issueNumber: j.issue,
+        isPartOf: {'@type': 'PublicationVolume', volumeNumber: j.volume, isPartOf: {'@type': 'Periodical', name: j.name, issn: j.issn, url: j.url}}
+      }
+    }
   ];
-  if (ep) {
-    const page = m.url + ep.url;
+  if (showCourse) {
+    // the listening time of the whole series, when every episode has a duration
+    const runTime = sorted.every(e => e.data.duration) && sorted.reduce((t, e) => t + seconds(e.data.duration), 0);
+    graph.push({
+      '@type': ['Course', 'LearningResource'], '@id': ids.course, url: `${home}course/`,
+      name: guideCitation.title, description: courseData.eleventyComputed.description({}), // the index page's description
+      author: guideCitation.authors.map(a => ref(`${m.url}${a.url}#person`)),
+      provider: ref(ids.org), publisher: ref(ids.org), datePublished: String(guideCitation.year),
+      inLanguage: m.lang, isAccessibleForFree: true, license: m.license.url,
+      learningResourceType: ['curriculum guide', 'discussion questions'],
+      about: ref(ids.podcast), isBasedOn: ref(ids.article), encoding: pdf(m.url + m.curriculumGuide.pdf),
+      timeRequired: isoDuration(runTime),
+      hasPart: courseData.guideSections.map(s => ({'@type': 'LearningResource', '@id': `${m.url}${s.url}#learningresource`, name: s.title, url: m.url + s.url}))
+    });
+  }
+  if (p.layout === 'course' && p.url !== '/course/') {
+    const e = byNumber(p.url.match(/^\/course\/episode-(\d+)\//)?.[1]);
+    graph.push({
+      '@type': 'LearningResource', '@id': `${page}#learningresource`, url: page, name: p.title, description: p.description,
+      inLanguage: m.lang, isPartOf: ref(ids.course), about: e ? ref(episodeId(e)) : undefined
+    });
+  }
+  if (p.layout === 'episode') {
+    const time = isoDuration(p.duration);
+    const transcript = p.transcript ? m.url + p.transcript : undefined; // the HTML transcript page
     const person = name => {
-      const bio = (ep.bios || []).find(b => b.data.name === name)?.url; // same match as the bioUrl filter
+      const bio = (p.bios || []).find(b => b.data.name === name)?.url; // same match as the bioUrl filter
       return bio ? {'@type': 'Person', '@id': `${m.url}${bio}#person`, name, url: m.url + bio} : {'@type': 'Person', name};
     };
     graph.push({
       '@type': 'PodcastEpisode', '@id': `${page}#episode`, url: page, mainEntityOfPage: page,
-      name: ep.title, description: ep.description, episodeNumber: ep.episode,
-      datePublished: ymd(ep.date), inLanguage: m.lang,
+      name: p.title, description: p.description, episodeNumber: p.episode,
+      datePublished: ymd(p.date), inLanguage: m.lang, timeRequired: time,
       partOfSeries: ref(ids.podcast), publisher: ref(ids.org), copyrightHolder: ref(ids.org), license: m.license.url,
-      creator: ep.host ? person(ep.host) : ref(ids.org),
-      contributor: ep.guests?.length ? ep.guests.map(person) : undefined,
-      keywords: ep.tags?.length ? ep.tags.map(keyword).join(', ') : undefined,
-      associatedMedia: ep.audio?.url ? {'@type': 'AudioObject', contentUrl: ep.audio.url, encodingFormat: ep.audio.type} : undefined
+      creator: p.host ? person(p.host) : ref(ids.org),
+      contributor: p.guests?.length ? p.guests.map(person) : undefined,
+      keywords: p.tags?.length ? p.tags.map(keyword).join(', ') : undefined,
+      accessibilityFeature: transcript ? ['transcript'] : undefined,
+      isBasedOn: ref(ids.article),
+      // schema.org's `transcript` is Text on AudioObject, not on the episode: here, the transcript page's address
+      associatedMedia: p.audio?.url
+        ? {'@type': 'AudioObject', contentUrl: p.audio.url, encodingFormat: p.audio.type, duration: time, transcript}
+        : undefined
+    });
+  }
+  if (p.layout === 'bio') {
+    graph.push({
+      '@type': 'ProfilePage', '@id': `${page}#webpage`, url: page, name: p.title, inLanguage: m.lang,
+      isPartOf: ref(ids.site), breadcrumb: ref(`${page}#breadcrumb`),
+      mainEntity: {
+        '@type': 'Person', '@id': `${page}#person`, name: p.name, url: page, description: p.bio,
+        image: p.avatar ? new URL(p.avatar, home).href : undefined,
+        sameAs: p.links?.length ? p.links.map(l => new URL(l.url, home).href) : undefined,
+        affiliation: p.affiliation, jobTitle: p.jobTitle
+      }
+    });
+  }
+  if (p.url !== '/') {
+    // Home > section index (when it is a real page) > [the episode, for a transcript] > this page. Names are page titles.
+    const [, section, slug] = p.url.split('/');
+    const parent = {episodes: '/episodes/', course: '/course/', bios: '/about/', transcripts: '/episodes/'}[section];
+    const heard = section === 'transcripts' && byNumber(slug.replace('episode-', ''));
+    const trail = [
+      {name: m.siteName, url: '/'},
+      parent && parent !== p.url && {name: pages.find(x => x.url === parent)?.data.title, url: parent},
+      heard && {name: heard.data.title, url: heard.url},
+      {name: heard ? 'Transcript' : p.title, url: p.url}
+    ].filter(c => c?.name);
+    graph.push({
+      '@type': 'BreadcrumbList', '@id': `${page}#breadcrumb`,
+      itemListElement: trail.map((c, i) => ({'@type': 'ListItem', position: i + 1, name: c.name, item: m.url + c.url}))
     });
   }
   // A literal closing script tag must never escape the JSON-LD element.

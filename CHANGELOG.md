@@ -4,6 +4,20 @@ Notable changes to the Healing the Sacred site. The format follows [Keep a Chang
 
 ## [Unreleased]
 
+### Added
+
+- Open Graph cards: every page gets a 1200x630 JPEG card at `/assets/og/<url-slug>.jpg`, rendered at build time by Typst (`eleventy-plugin-typst-images`) from `src/_typst/og.typ`. Episode cards show the number, title, host and guests. The `{% ogCard %}` shortcode lives in `src/_config/shortcodes/og.js`. The 3000x3000 cover follows as a second `og:image`, and `twitter:image` points to the card. Fonts (Red Hat Display Black, Atkinson Hyperlegible) are OFL TTFs in `src/_typst/fonts/`.
+- JSON-LD: the companion *International Journal on Responsibility* article as its own `ScholarlyArticle` node (DOI, issue, volume, ISSN, licence), referenced by `isBasedOn` from the series, each episode and the course. Episodes gain `timeRequired`, an AudioObject `duration` and `transcript`. `/course/` is a `Course`/`LearningResource` with each section a `LearningResource`. Bios are `ProfilePage`s. Every page but the home page has a `BreadcrumbList`.
+- `/llms.txt` (`src/common/llms.njk`), generated from the episodes, transcripts, curriculum guide and pages.
+- An `{% email %}` shortcode (`src/_config/shortcodes/email.js`) that writes mailto links as character entities with a hidden decoy subdomain, after Philip Renich's method. Used on `/contact/` and in the footer h-card.
+
+### Changed
+
+- `/search/` is out of `sitemap.xml` and carries `noindex, follow`.
+- The head's RSS `<link rel="alternate">` points to the Buzzsprout feed (`alternate` in `meta.feeds`). `/subscribe/` still lists `/feed/feed.rss`.
+- Fuller `<title>` and `og:title` for the home page and the curriculum guide (`headTitle` in front matter or directory data). Headings on the pages are unchanged.
+- Production builds take about 2.6s from a cold cache (57 cards) and about 1s once `.cache/typst-images/` is warm.
+
 ### Fixed
 
 - Post-launch copy: the About page, home subscribe band and curriculum guide (web and PDF) no longer say the series is unreleased. The About page lists all eight guests with bio links.

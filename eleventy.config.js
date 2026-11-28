@@ -7,6 +7,8 @@ import events from './src/_config/events.js';
 import filters from './src/_config/filters.js';
 import plugins from './src/_config/plugins.js';
 import {svgShortcode} from './src/_config/shortcodes/svg.js';
+import {emailShortcode} from './src/_config/shortcodes/email.js';
+import {ogCards} from './src/_config/shortcodes/og.js';
 import * as pagefind from 'pagefind';
 import {curriculumGuide} from './src/_data/meta.js';
 
@@ -33,6 +35,7 @@ export default async function (eleventyConfig) {
 
   eleventyConfig.addPlugin(plugins.htmlConfig);
   eleventyConfig.addPlugin(plugins.drafts);
+  eleventyConfig.addPlugin(ogCards); // a Typst social card for every page
 
   eleventyConfig.addBundle('css', {hoist: true});
   eleventyConfig.addBundle('js', {hoist: true}); // the theme switch, inlined in the head
@@ -41,6 +44,7 @@ export default async function (eleventyConfig) {
   Object.entries(filters).forEach(([name, filter]) => eleventyConfig.addFilter(name, filter));
 
   eleventyConfig.addShortcode('svg', svgShortcode);
+  eleventyConfig.addShortcode('email', emailShortcode);
   eleventyConfig.addShortcode('year', () => `${new Date().getFullYear()}`);
 
   // Images are pre-sized WebP (no build-time image step); the feed keeps its 3000px JPG and iOS its PNG touch icon.
