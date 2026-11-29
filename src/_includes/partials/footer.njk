@@ -11,7 +11,7 @@
     <div class="cluster gutter-xs">
       <nav class="cluster text-step-0" aria-label="{{ meta.navigation.ariaBottom }}">
         {# the publisher's h-card #}
-        <span class="h-card">&copy; {% year %} <a class="p-name p-org u-url no-indicator" rel="me" href="{{ meta.author.website }}">{{ meta.author.name }}</a><a class="u-url u-uid" href="{{ meta.url }}/" hidden>{{ meta.author.name }}</a>{% email meta.author.email, '', 'u-email', true %}</span>
+        <span class="h-card">&copy; {% year %} <a class="p-name p-org u-url u-uid no-indicator" rel="me" href="{{ meta.author.organization.url }}">{{ meta.author.name }}</a>{% email meta.author.email, '', 'u-email', true %}<span hidden><data class="u-logo" value="{{ meta.author.organization.logo.url }}"></data><span class="p-note">{{ meta.author.organization.description }}</span><span class="p-adr h-adr"><span class="p-street-address">{{ meta.author.organization.address.streetAddress }}</span>, <span class="p-locality">{{ meta.author.organization.address.addressLocality }}</span>, <span class="p-region">{{ meta.author.organization.address.addressRegion }}</span> <span class="p-postal-code">{{ meta.author.organization.address.postalCode }}</span>, <span class="p-country-name">{{ meta.author.organization.address.addressCountry }}</span></span></span></span>
         <a class="no-indicator" href="{{ meta.links.lakeback }}">{{ meta.links.lakeback | host }}</a>
         <a class="no-indicator" rel="me" href="{{ meta.links.mastodon }}">Mastodon</a>
         {% for item in navigation.bottom %}

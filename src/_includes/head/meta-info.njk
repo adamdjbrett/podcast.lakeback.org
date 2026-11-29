@@ -109,6 +109,7 @@
 <meta name="prism.publicationName" content="{{ meta.siteName }}" />
 {% if isEpisode %}
   <meta name="citation_date" content="{{ isoDate }}" />
+  <meta name="citation_publication_date" content="{{ isoDate }}" />
   {# Zotero reads the episode number from prism.number (issue, moved to the podcast's Episode Number). The translator ignores
      zotero:episodeNumber and zotero:seriesTitle, and has no route to Series Title: prism.publicationName ends up in Extra. #}
   <meta name="prism.number" content="{{ episode }}" />
@@ -118,6 +119,7 @@
 {% endif %}
 {% if isGuideIndex %}
   <meta name="citation_date" content="{{ guideCitation.year }}" />
+  <meta name="citation_publication_date" content="{{ guideCitation.year }}" />
   <meta name="citation_technical_report_institution" content="{{ meta.author.name }}" />
   <meta name="citation_pdf_url" content="{{ meta.url }}{{ meta.curriculumGuide.pdf }}" />
 {% endif %}
