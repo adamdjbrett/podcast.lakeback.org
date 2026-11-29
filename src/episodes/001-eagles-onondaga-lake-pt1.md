@@ -9,6 +9,7 @@ guests: ["Tina Thomas", "Sarah Shute"]
 tags: ["onondaga-lake", "eagles", "contamination", "environment", "peacemaker"]
 url: "https://www.buzzsprout.com/2667694/episodes/20165915-the-eagles-return-to-onondaga-lake-part-1.mp3"
 buzzsprout: 20165915
+doi: "10.17613/388k3-tzq67"
 ---
 
 ## Show notes

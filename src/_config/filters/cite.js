@@ -1,6 +1,10 @@
 import {isoDate, readableDate} from './dates.js';
 const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;');
 const tex = s => String(s).replace(/[&%$#_{}]/g, '\\$&');
+// The KC Works DOI (front matter `doi`, guideCitation.doi). Chicago cites it in place of the page URL;
+// the download formats carry both.
+const doiUrl = doi => doi && `https://doi.org/${doi}`;
+const bibDoi = doi => (doi ? `,\n  doi          = {${doi}}` : '');
 
 /**
  * One episode, cited four ways. `format` is 'chicago' (an HTML string for the page) or a file
@@ -25,7 +29,7 @@ export const cite = (ep, meta, format = 'chicago') => {
       sentence && `${sentence}.`,
       `${readableDate(ep.date)}.`,
       `${esc(medium)}.`,
-      `${url}.`
+      `${doiUrl(d.doi) || url}.`
     ]
       .filter(Boolean)
       .join(' ');
@@ -45,6 +49,7 @@ export const cite = (ep, meta, format = 'chicago') => {
         ['M3', medium],
         ['AB', d.description],
         ['LA', meta.lang],
+        ['DO', d.doi],
         ['UR', url],
         ['ER', '']
       ]
@@ -70,6 +75,7 @@ export const cite = (ep, meta, format = 'chicago') => {
           dimensions: d.duration,
           abstract: d.description,
           language: meta.lang,
+          DOI: d.doi,
           URL: url
         }
       ],
@@ -87,7 +93,7 @@ export const cite = (ep, meta, format = 'chicago') => {
   month        = {${month}},
   day          = {${day}},
   note         = {${tex(medium)}},
-  url          = {${url}}
+  url          = {${url}}${bibDoi(d.doi)}
 }
 `;
   }
@@ -101,19 +107,20 @@ export const citeGuide = (guide, meta, format = 'chicago') => {
   if (format === 'chicago') {
     const [first, ...others] = guide.authors;
     const authors = [`${first.family}, ${first.given}`, ...others.map(author => `${author.given} ${author.family}`)].join(', and ');
-    return `${esc(authors)}. <cite>${esc(guide.title)}</cite>. ${esc(publisher)}, ${guide.year}. ${url}.`;
+    return `${esc(authors)}. <cite>${esc(guide.title)}</cite>. ${esc(publisher)}, ${guide.year}. ${doiUrl(guide.doi) || url}.`;
   }
   if (format === 'ris') {
     return [
       ['TY', 'RPRT'], ['TI', guide.title],
       ...guide.authors.map(author => ['AU', `${author.family}, ${author.given}`]),
-      ['PB', publisher], ['PY', guide.year], ['LA', meta.lang], ['UR', url], ['ER', '']
-    ].map(([tag, value]) => `${tag}  - ${String(value).replace(/\s+/g, ' ')}`).join('\r\n') + '\r\n';
+      ['PB', publisher], ['PY', guide.year], ['LA', meta.lang], ['DO', guide.doi], ['UR', url], ['ER', '']
+    ].filter(([tag, value]) => tag === 'ER' || value)
+      .map(([tag, value]) => `${tag}  - ${String(value).replace(/\s+/g, ' ')}`).join('\r\n') + '\r\n';
   }
   if (format === 'csl.json') {
     return JSON.stringify([{
       id: guide.id, type: 'report', title: guide.title, author: guide.authors.map(({given, family}) => ({given, family})),
-      publisher, issued: {'date-parts': [[guide.year]]}, language: meta.lang, URL: url
+      publisher, issued: {'date-parts': [[guide.year]]}, language: meta.lang, DOI: guide.doi, URL: url
     }], null, 2);
   }
   if (format === 'bib') {
@@ -122,7 +129,7 @@ export const citeGuide = (guide, meta, format = 'chicago') => {
   title       = {${tex(guide.title)}},
   institution = {${tex(publisher)}},
   year        = {${guide.year}},
-  url         = {${url}}
+  url         = {${url}}${guide.doi ? `,\n  doi         = {${guide.doi}}` : ''}
 }
 `;
   }

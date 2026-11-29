@@ -9,6 +9,7 @@ guests: ["Tadodaho Sidney Hill"]
 tags: ["peacemaker", "great-law-of-peace", "onondaga-lake", "contamination", "land-rights", "water"]
 url: "https://www.buzzsprout.com/2667694/episodes/20165980-tadodaho-sidney-hill-on-the-peacemaker-and-onondaga-lake.mp3"
 buzzsprout: 20165980
+doi: "10.17613/ennwc-mx196"
 ---
 
 ## Show notes

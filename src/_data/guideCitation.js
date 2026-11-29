@@ -6,5 +6,6 @@ export default {
     {given: 'Betty', family: 'Hill (Lyons)', url: '/bios/betty-lyons-hill/'}
   ],
   year: 2026,
+  doi: '10.17613/ch6dg-fsx89', // KC Works record; its PDF carries the same DOI on the cover
   url: '/course/'
 };

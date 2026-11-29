@@ -4,14 +4,24 @@
 # Needs: pandoc, uv (it fetches WeasyPrint), and Pango from Homebrew.
 # Output: src/_materials/curriculum-guide/healing-the-sacred-curriculum-guide.pdf, a tagged PDF/UA-1 file
 # with bookmarks from the headings and metadata from the values below.
+# The cover carries the Knowledge Commons Works DOI from src/_data/guideCitation.js (the deposited PDF has
+# the same cover); exiftool, when installed, also writes it to the XMP.
 set -eu
 cd "$(dirname "$0")"
 
 SRC=../healing-the-sacred-curriculum-guide.md
 OUT=../healing-the-sacred-curriculum-guide.pdf
 TODAY=$(date +%Y-%m-%d)
+DOI=$(sed -n "s/^ *doi: '\([^']*\)'.*/\1/p" ../../../_data/guideCitation.js)
+TMP=../.build-with-doi.md
+trap 'rm -f "$TMP" ../curriculum-guide.build.html' EXIT
 
-pandoc "$SRC" -f gfm -t html5 --wrap=none \
+# The DOI paragraph goes last on the cover, just before the first horizontal rule.
+awk -v doi="$DOI" 'doi != "" && !done && /^---$/ && NR > 1 {
+  print "<p style=\"font: 700 11.5pt var(--font-ui); background: var(--sheet); border-left: 3pt solid var(--lake); padding: 0.08in 0.16in; margin-top: 0.3in;\">DOI <a href=\"https://doi.org/" doi "\">https://doi.org/" doi "</a></p>\n"
+  done = 1 } { print }' "$SRC" > "$TMP"
+
+pandoc "$TMP" -f gfm -t html5 --wrap=none \
   --template template.html --lua-filter layout.lua \
   -M lang=en-US \
   -M pagetitle="Healing the Sacred: Restoring Onondaga Lake through Story, Ceremony, and Public Scholarship. Curriculum Guide" \
@@ -23,5 +33,7 @@ pandoc "$SRC" -f gfm -t html5 --wrap=none \
 
 # The HTML sits beside the markdown so "assets/..." image paths resolve.
 uvx --python 3.13 weasyprint ../curriculum-guide.build.html "$OUT" --pdf-variant pdf/ua-1 --dpi 300
-rm ../curriculum-guide.build.html
+if [ -n "$DOI" ] && command -v exiftool >/dev/null; then
+  exiftool -q -overwrite_original "-XMP-dc:Identifier=https://doi.org/$DOI" "$OUT"
+fi
 echo "Wrote $OUT"

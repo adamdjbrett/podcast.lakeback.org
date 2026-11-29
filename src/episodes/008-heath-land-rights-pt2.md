@@ -9,6 +9,7 @@ guests: ["Joseph J. Heath"]
 tags: ["onondaga-lake", "contamination", "environment", "water", "land-rights", "onondaga-nation"]
 url: "https://www.buzzsprout.com/2667694/episodes/20165993-joseph-j-heath-on-onondaga-land-rights-and-the-lake-part-2.mp3"
 buzzsprout: 20165993
+doi: "10.17613/r55z2-yae30"
 ---
 
 ## Show notes

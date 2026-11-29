@@ -9,6 +9,7 @@ guests: ["Ciarrai Eaton"]
 tags: ["womens-rights", "matriarchy", "haudenosaunee", "history", "treaties", "onondaga-lake"]
 url: "https://www.buzzsprout.com/2667694/episodes/20166008-matilda-joslyn-gage-and-the-haudenosaunee-part-2.mp3"
 buzzsprout: 20166008
+doi: "10.17613/7w2x1-f8s36"
 ---
 
 ## Show notes

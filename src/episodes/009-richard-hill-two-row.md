@@ -9,6 +9,7 @@ guests: ["Richard W. Hill, Sr."]
 tags: ["haudenosaunee", "great-law-of-peace", "wampum", "two-row-wampum", "peacemaker", "onondaga-lake"]
 url: "https://www.buzzsprout.com/2667694/episodes/20166001-richard-w-hill-sr-on-the-great-law-wampum-and-the-two-row-wampum-treaty.mp3"
 buzzsprout: 20166001
+doi: "10.17613/71beb-c5z61"
 ---
 
 ## Show notes

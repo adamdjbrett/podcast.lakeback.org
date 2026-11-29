@@ -97,6 +97,13 @@
 <meta name="citation_publisher" content="{{ meta.author.name }}" />
 <meta name="citation_abstract" content="{{ metaDescription }}" />
 <meta name="citation_public_url" content="{{ canonical }}" />
+{# The Knowledge Commons Works DOI (episode front matter `doi`, guideCitation.doi). Course section pages cite the guide but are not it. #}
+{% set pageDoi = guideCitation.doi if isGuideIndex else (doi if isEpisode else '') %}
+{% if pageDoi %}
+  <meta name="citation_doi" content="{{ pageDoi }}" />
+  <meta name="prism.doi" content="{{ pageDoi }}" />
+  <link rel="cite-as" href="https://doi.org/{{ pageDoi }}" />
+{% endif %}
 <meta name="citation_language" content="{{ meta.lang }}" />
 <meta name="prism.publicationName" content="{{ meta.siteName }}" />
 {% if isEpisode %}

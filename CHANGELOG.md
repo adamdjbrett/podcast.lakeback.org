@@ -6,6 +6,11 @@ Notable changes to the Healing the Sacred site. The format follows [Keep a Chang
 
 ### Added
 
+- DOIs from Knowledge Commons Works (collection `healing-the-sacred`, each record holds the transcript PDF and the episode MP3): episode front matter `doi`, and `doi` in `src/_data/guideCitation.js` for the curriculum guide. Chicago citations give `https://doi.org/<doi>` in place of the page URL; the RIS (`DO`), CSL JSON (`DOI`) and BibTeX (`doi`) downloads carry it beside the URL. Episode pages and `/course/` add `citation_doi`, `prism.doi` and `<link rel="cite-as">`, and their PodcastEpisode and Course JSON-LD nodes a DOI `identifier`; course section pages do not, since they cite the guide rather than being it.
+
+### Changed
+
+- The eleven transcript PDFs (`src/assets/transcripts/`) and the curriculum guide PDF are now the files deposited at Knowledge Commons Works, byte for byte, under the same file names. Each transcript has a title page with its DOI and a DOI footer, is built from the current transcript manuscripts, and passes PDF/UA-1. They replace the 14–22 November interview-only PDFs. The guide's cover shows its DOI, and `pdf/build.sh` now adds it there from `guideCitation.js`, so rebuilding the guide keeps it. The transcript PDFs are built outside this repo, by the deposit scripts.
 - Open Graph cards: every page gets a 1200x630 JPEG card at `/assets/og/<url-slug>.jpg`, rendered at build time by Typst (`eleventy-plugin-typst-images`) from `src/_typst/og.typ`. Episode cards show the number, title, host and guests. The `{% ogCard %}` shortcode lives in `src/_config/shortcodes/og.js`. The 3000x3000 cover follows as a second `og:image`, and `twitter:image` points to the card. Fonts (Red Hat Display Black, Atkinson Hyperlegible) are OFL TTFs in `src/_typst/fonts/`.
 - JSON-LD: the companion *International Journal on Responsibility* article as its own `ScholarlyArticle` node (DOI, issue, volume, ISSN, licence), referenced by `isBasedOn` from the series, each episode and the course. Episodes gain `timeRequired`, an AudioObject `duration` and `transcript`. `/course/` is a `Course`/`LearningResource` with each section a `LearningResource`. Bios are `ProfilePage`s. Every page but the home page has a `BreadcrumbList`.
 - `/llms.txt` (`src/common/llms.njk`), generated from the episodes, transcripts, curriculum guide and pages.

@@ -9,6 +9,7 @@ guests: ["Rex Lyons"]
 tags: ["lacrosse", "onondaga-lake", "sovereignty", "womens-rights", "matriarchy", "peacemaker"]
 url: "https://www.buzzsprout.com/2667694/episodes/20165978-rex-lyons-on-lacrosse-and-the-haudenosaunee-nationals-part-2.mp3"
 buzzsprout: 20165978
+doi: "10.17613/cq7xn-mtt41"
 ---
 
 ## Show notes

@@ -9,6 +9,7 @@ guests: ["Joseph J. Heath"]
 tags: ["onondaga-nation", "land-rights", "sovereignty", "treaties", "law", "history"]
 url: "https://www.buzzsprout.com/2667694/episodes/20165986-joseph-j-heath-on-onondaga-land-rights-and-the-lake-part-1.mp3"
 buzzsprout: 20165986
+doi: "10.17613/pa19r-4vm02"
 ---
 
 ## Show notes

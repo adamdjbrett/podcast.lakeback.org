@@ -2,7 +2,7 @@
    a BreadcrumbList off the home page, and PodcastEpisode, LearningResource or ProfilePage on episode, course and bio pages. #}
 {% set ldPage = {
   url: page.url, layout: layout, title: title, description: description,
-  date: page.date, episode: episode, host: host, guests: guests, tags: tags, audio: audio, duration: duration, transcript: transcript, bios: collections.bios,
+  date: page.date, episode: episode, host: host, guests: guests, tags: tags, audio: audio, duration: duration, transcript: transcript, doi: doi, bios: collections.bios,
   name: name, bio: bio, avatar: avatar, links: links, affiliation: affiliation, jobTitle: jobTitle
 } %}
 <script type="application/ld+json">

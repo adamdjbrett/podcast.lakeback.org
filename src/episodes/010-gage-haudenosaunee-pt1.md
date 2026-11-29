@@ -9,6 +9,7 @@ guests: ["Ciarrai Eaton"]
 tags: ["womens-rights", "matriarchy", "haudenosaunee", "oral-history", "history", "law"]
 url: "https://www.buzzsprout.com/2667694/episodes/20166004-matilda-joslyn-gage-and-the-haudenosaunee-part-1.mp3"
 buzzsprout: 20166004
+doi: "10.17613/dktca-vng60"
 ---
 
 ## Show notes

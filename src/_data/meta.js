@@ -200,6 +200,8 @@ export const jsonLd = (m, p = {url: '/'}, episodes = [], pages = []) => {
   const bioId = slug => `${home}bios/${slug}/#person`;
   const episodeId = e => `${m.url}${e.url}#episode`;
   const pdf = url => ({'@type': 'MediaObject', contentUrl: url, encodingFormat: 'application/pdf'});
+  // The Knowledge Commons Works DOI, written like the article's identifier below.
+  const doiId = doi => (doi ? {'@type': 'PropertyValue', propertyID: 'DOI', value: doi, url: `https://doi.org/${doi}`} : undefined);
   const person = c =>
     c.bio
       ? {'@type': 'Person', '@id': bioId(c.bio), name: c.name, alternateName: c.alternateName, sameAs: c.sameAs, url: `${home}bios/${c.bio}/`}
@@ -278,7 +280,7 @@ export const jsonLd = (m, p = {url: '/'}, episodes = [], pages = []) => {
       '@type': ['Course', 'LearningResource'], '@id': ids.course, url: `${home}course/`,
       name: guideCitation.title, description: courseData.eleventyComputed.description({}), // the index page's description
       author: guideCitation.authors.map(a => ref(`${m.url}${a.url}#person`)),
-      provider: ref(ids.org), publisher: ref(ids.org), datePublished: String(guideCitation.year),
+      provider: ref(ids.org), publisher: ref(ids.org), datePublished: String(guideCitation.year), identifier: doiId(guideCitation.doi),
       inLanguage: m.lang, isAccessibleForFree: true, license: m.license.url,
       learningResourceType: ['curriculum guide', 'discussion questions'],
       about: ref(ids.podcast), isBasedOn: ref(ids.article), encoding: pdf(m.url + m.curriculumGuide.pdf),
@@ -302,7 +304,7 @@ export const jsonLd = (m, p = {url: '/'}, episodes = [], pages = []) => {
     };
     graph.push({
       '@type': 'PodcastEpisode', '@id': `${page}#episode`, url: page, mainEntityOfPage: page,
-      name: p.title, description: p.description, episodeNumber: p.episode,
+      name: p.title, description: p.description, episodeNumber: p.episode, identifier: doiId(p.doi),
       datePublished: ymd(p.date), inLanguage: m.lang, timeRequired: time,
       partOfSeries: ref(ids.podcast), publisher: ref(ids.org), copyrightHolder: ref(ids.org), license: m.license.url,
       creator: p.host ? person(p.host) : ref(ids.org),

@@ -9,6 +9,7 @@ guests: ["Jake Edwards"]
 tags: ["onondaga-lake", "thanksgiving-address", "land-rights", "doctrine-of-discovery", "treaties", "contamination"]
 url: "https://www.buzzsprout.com/2667694/episodes/20165966-jake-edwards-on-onondaga-lake-and-the-ganohe-nio.mp3"
 buzzsprout: 20165966
+doi: "10.17613/6zbkq-1sz97"
 
 ---
 

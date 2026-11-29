@@ -9,6 +9,7 @@ guests: ["Rex Lyons"]
 tags: ["lacrosse", "haudenosaunee", "sovereignty", "environment", "oral-history"]
 url: "https://www.buzzsprout.com/2667694/episodes/20165972-rex-lyons-on-lacrosse-and-the-haudenosaunee-nationals-part-1.mp3"
 buzzsprout: 20165972
+doi: "10.17613/n7e09-6k006"
 ---
 
 ## Show notes
