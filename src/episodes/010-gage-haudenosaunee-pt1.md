@@ -25,8 +25,8 @@ In this episode, Patricia Nolan Vogt speaks with Ciarrai Eaton, Executive Direct
 ## Further resources
 
 - [Matilda Joslyn Gage Foundation](https://www.matildajoslyngage.org/): The foundation Ciarrai Eaton leads, with information on Gage's life, her home in Fayetteville, and its programs.
-- [Haudenosaunee women inspired women’s suffrage movement](https://aila.ngo/haudenosaunee-women-inspired-womens-suffrage-movement/): 2020 commentary by Betty Lyons on Haudenosaunee women’s influence on the suffrage movement.
-- [NY Daily News Op-Ed: Haudenosaunee Influence on Women’s Rights Movement](https://aila.ngo/ny-daily-news-op-ed-haudenosaunee-influence-on-womens-rights-movement/): 2020 post linking to an op-ed by Betty Lyons and Sally Roesch Wagner on overlooked suffrage figures and matrilineal Haudenosaunee society.
+- [Haudenosaunee women inspired women’s suffrage movement](https://www.aila.ngo/haudenosaunee-women-inspired-womens-suffrage-movement/): 2020 commentary by Betty Lyons on Haudenosaunee women’s influence on the suffrage movement.
+- [NY Daily News Op-Ed: Haudenosaunee Influence on Women’s Rights Movement](https://www.aila.ngo/ny-daily-news-op-ed-haudenosaunee-influence-on-womens-rights-movement/): 2020 post linking to an op-ed by Betty Lyons and Sally Roesch Wagner on overlooked suffrage figures and matrilineal Haudenosaunee society.
 - Wagner, Sally Roesch. *Sisters in Spirit: Haudenosaunee (Iroquois) Influence on Early American Feminists*. Native Voices, 2001. Argues that early American feminists drew on Haudenosaunee women’s roles, the central subject of the episode.
 - Noel, Jan. “‘Fertile with Fine Talk’: Ungoverned Tongues among Haudenosaunee Women and Their Neighbors.” *Ethnohistory* 57, no. 2 (2010). Uses colonial-era records to examine the public voice Haudenosaunee women had in governance.
 - Rodriguez, Jeanette, with Iakoiane Wakerahkats:teh. *A Clan Mother’s Call: Reconstructing Haudenosaunee Cultural Memory*. State University of New York Press, 2017. Covers the role of clan mothers in Haudenosaunee life, relevant to the episode’s discussion of matrilineal clans.

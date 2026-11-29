@@ -5,7 +5,7 @@ bio: "Program Coordinator and Caseworker at the American Indian Law Alliance; On
 links:
   - label: "AILA Staff and Board"
     icon: "globe"
-    url: "https://aila.ngo/staff-and-board/"
+    url: "https://www.aila.ngo/staff-and-board/"
 ---
 Patricia Nolan Vogt (Onondaga descent) is Program Coordinator and Caseworker for the Executive Director of the American Indian Law Alliance.
 

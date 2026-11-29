@@ -36,7 +36,7 @@ The conversation then turns to the Two Row Wampum and its significance to Hauden
 - Williams, Kayanesenh Paul. *Kayanerenkó:wa: The Great Law of Peace*. University of Manitoba Press, 2018. Book-length treatment of the Great Law as a legal and political order.
 - Richter, Daniel K., and James H. Merrell, eds. *Beyond the Covenant Chain: The Iroquois and Their Neighbors in Indian North America, 1600-1800*. Syracuse University Press, 1987. Essays placing the Covenant Chain within wider Native diplomacy.
 - [The Two Row Wampum: a Repudiation of the Doctrine of Discovery](https://doctrineofdiscovery.org/blog/two-row-wampum-doctrine-discovery/): Excerpt and link to an article on the Dutch, English, and French agreements and what they say about Discovery.
-- [Inaugural event for the Two Row Wampum Renewal Campaign](https://aila.ngo/inaugural-event-for-the-two-row-wampum-renewal-campaign/): AILA post on the campaign to renew the Two Row relationship.
+- [Inaugural event for the Two Row Wampum Renewal Campaign](https://www.aila.ngo/inaugural-event-for-the-two-row-wampum-renewal-campaign/): AILA post on the campaign to renew the Two Row relationship.
 - [Digital Testimony of the Haudenosaunee](https://doctrineofdiscovery.org/resource/link/digital-wampum-haudenosaunee-resources/): Listing of the Digital Wampum project, which collects Haudenosaunee testimony.
 
 ### From related projects

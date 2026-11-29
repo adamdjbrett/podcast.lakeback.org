@@ -5,7 +5,7 @@ bio: "Onondaga Nation, Eel Clan; cultural educator, traditional foods caterer, a
 links:
   - label: "AILA Staff and Board"
     icon: "globe"
-    url: "https://aila.ngo/staff-and-board/"
+    url: "https://www.aila.ngo/staff-and-board/"
 ---
 Gwahuntiyosta ("She Has Beautiful Fields"), Tina Hill Thomas, is a member of the Onondaga Nation Eel Clan and lives on the Onondaga Nation. Her professional background is in hotel and restaurant management, and she has catered independently for over ten years, specializing in traditional Haudenosaunee foods.
 

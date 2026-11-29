@@ -27,9 +27,9 @@ In this episode, Patricia Nolan Vogt, Tina Thomas, and Sarah Shute continue to e
 
 - [Thanksgiving Address: Greetings to the Natural World](https://americanindian.si.edu/environment/pdf/01_02_Thanksgiving_Address.pdf): PDF from the Smithsonian's National Museum of the American Indian with the words of the Thanksgiving Address in English, for reading alongside the episode.
 - [Sean Kirst: At a sacred place, 'mindblowing' tale of the nesting eagles of Onondaga Lake](https://centralcurrent.org/sean-kirst-at-a-sacred-place-mindblowing-tale-of-the-nesting-eagles-of-onondaga-lake/): Central Current column on the eagles nesting at the Skä•noñh Center and the people who watch over them.
-- [The blood in our veins: Onondagas reignite effort to win back Maple Bay, a foothold on Onondaga Lake](https://aila.ngo/the-blood-in-our-veins-onondagas-reignite-effort-to-win-back-maple-bay-a-foothold-on-onondaga-lake/): Reported piece on the Onondaga Nation's effort to regain Maple Bay.
-- [Call to Action to Save Our Lake and Return Maple Bay!](https://aila.ngo/call-to-action-to-save-our-lake-and-return-maple-bay/): AILA's call to support the return of Maple Bay.
-- [Onondaga Nation Receives Over a Thousand Acres of #LandBack](https://aila.ngo/onondaga-nation-receives-over-a-thousand-acres-of-landback/): Roundup of 2024 coverage of a land return to the Nation.
+- [The blood in our veins: Onondagas reignite effort to win back Maple Bay, a foothold on Onondaga Lake](https://www.aila.ngo/the-blood-in-our-veins-onondagas-reignite-effort-to-win-back-maple-bay-a-foothold-on-onondaga-lake/): Reported piece on the Onondaga Nation's effort to regain Maple Bay.
+- [Call to Action to Save Our Lake and Return Maple Bay!](https://www.aila.ngo/call-to-action-to-save-our-lake-and-return-maple-bay/): AILA's call to support the return of Maple Bay.
+- [Onondaga Nation Receives Over a Thousand Acres of #LandBack](https://www.aila.ngo/onondaga-nation-receives-over-a-thousand-acres-of-landback/): Roundup of 2024 coverage of a land return to the Nation.
 - [The Haudenosaunee (Iroquois) Great Binding Peace](https://outcome.doctrineofdiscovery.org/ecozoic/essay1/haudenosaunee-great-binding-peace/): Essay on the Great Law of Peace in the Outcome archive.
 - [Digital Testimony of the Haudenosaunee](https://www.digitalwampum.org/): Haudenosaunee-led site of teachings and histories, listed on doctrineofdiscovery.org.
 - Williams, Kayanesenh Paul. *Kayanerenkó:wa: The Great Law of Peace*. University of Manitoba Press, 2018. Full account of the Great Law, including the Tree of Peace.

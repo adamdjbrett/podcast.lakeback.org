@@ -1,5 +1,5 @@
 [
-  { "role": "Publisher", "name": "American Indian Law Alliance", "url": "https://aila.ngo" },
+  { "role": "Publisher", "name": "American Indian Law Alliance", "url": "https://www.aila.ngo" },
   { "role": "Campaign", "name": "LakeBack", "url": "https://lakeback.org" },
   { "role": "Site generator", "name": "Eleventy (11ty / Build Awesome), created by Zach Leatherman", "url": "https://www.11ty.dev" },
   { "role": "Starter", "name": "Eleventy Excellent, created by Lene Saile", "url": "https://github.com/madrilene/eleventy-excellent" },

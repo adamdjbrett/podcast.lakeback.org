@@ -25,7 +25,7 @@ In this episode, Gaeñ hia uh, Betty Lyons Hill, Executive Director of the Ameri
 ## Further resources
 
 - [Neighbor to Neighbor, Nation to Nation](https://peacecouncil.net/sites/default/files/NOON-booklet-web.pdf): Free educational booklet (PDF) of readings about the relationship between the Onondaga Nation and Central New York.
-- [Court denies Onondaga land rights lawsuit](https://aila.ngo/court-denies-onondaga-land-rights-lawsuit/): News report from 2010 on the federal dismissal of the Onondaga Nation's 2005 Land Rights Action under Sherrill.
+- [Court denies Onondaga land rights lawsuit](https://www.aila.ngo/court-denies-onondaga-land-rights-lawsuit/): News report from 2010 on the federal dismissal of the Onondaga Nation's 2005 Land Rights Action under Sherrill.
 - [City of Sherrill v. Oneida Indian Nation, 544 U.S. 197 (2005)](https://doctrineofdiscovery.org/blog/sherrill-v-oneida-doctrine-christian-discovery-denial-treaty-rights/): Commentary on the Supreme Court decision issued weeks after the Land Rights Action was filed and how it relies on the Doctrine of Discovery.
 - [City of Sherrill v. Oneida Indian Nation of New York](https://doctrineofdiscovery.org/sherrill-v-oneida-opinion-of-the-court/): Dana Lloyd's summary of the decision, with excerpts and a PDF of the Court's opinion for classroom reading.
 - [Onondaga Nation v. NY](https://doctrineofdiscovery.org/onondaga-nation-v-ny/): The Second Circuit appeal that upheld the dismissal on the equitable grounds set out in Sherrill.

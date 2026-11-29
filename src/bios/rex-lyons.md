@@ -5,7 +5,7 @@ bio: "Onondaga Nation, Eel Clan; lacrosse player, coach and administrator, award
 links:
   - label: "AILA staff and board"
     icon: "globe"
-    url: "https://aila.ngo/staff-and-board/"
+    url: "https://www.aila.ngo/staff-and-board/"
   - label: "Facebook"
     icon: "facebook-logo"
     url: "https://www.facebook.com/rex.lyons.35"

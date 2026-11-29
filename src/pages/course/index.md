@@ -15,6 +15,6 @@ permalink: /course/index.html
   </ol>
 </nav>
 
-*Healing the Sacred* is produced by Betty Hill (Lyons) (Onondaga Nation, Snipe Clan) and Adam DJ Brett, in collaboration with the [American Indian Law Alliance](https://aila.ngo/). It is funded by the American Indian Law Alliance and, in part, by the inaugural Public Scholarship Grant of the [American Academy of Religion](https://aarweb.org/).
+*Healing the Sacred* is produced by Betty Hill (Lyons) (Onondaga Nation, Snipe Clan) and Adam DJ Brett, in collaboration with the [American Indian Law Alliance](https://www.aila.ngo/). It is funded by the American Indian Law Alliance and, in part, by the inaugural Public Scholarship Grant of the [American Academy of Religion](https://aarweb.org/).
 
 {{ guide | safe }}

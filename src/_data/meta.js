@@ -13,7 +13,7 @@ export const lang = 'en';
 export const skipContent = 'Skip to content';
 export const author = {
   name: 'American Indian Law Alliance',
-  website: 'https://aila.ngo',
+  website: 'https://www.aila.ngo',
   email: 'media@aila.ngo',
   // AILA's NGO node, a copy of aila.ngo's src/_data/aila.json: re-copy that file here whenever it changes.
   organization: aila.organization

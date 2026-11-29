@@ -10,7 +10,7 @@ Adam DJ Brett and Betty Hill (Lyons)
 
 <img src="assets/aila-logo.webp" alt="American Indian Law Alliance" width="150"> <img src="assets/aar-logo.webp" alt="American Academy of Religion" width="220">
 
-*Healing the Sacred* is produced by Betty Hill (Lyons) (Onondaga Nation, Snipe Clan) and Adam DJ Brett, in collaboration with the [American Indian Law Alliance](https://aila.ngo/). It is funded by the American Indian Law Alliance and, in part, by the inaugural Public Scholarship Grant of the [American Academy of Religion](https://aarweb.org/).
+*Healing the Sacred* is produced by Betty Hill (Lyons) (Onondaga Nation, Snipe Clan) and Adam DJ Brett, in collaboration with the [American Indian Law Alliance](https://www.aila.ngo/). It is funded by the American Indian Law Alliance and, in part, by the inaugural Public Scholarship Grant of the [American Academy of Religion](https://aarweb.org/).
 
 ---
 
@@ -105,7 +105,7 @@ Each episode's own list puts sources from the Onondaga Nation and from Haudenosa
 3. Brett, Adam DJ, and Betty Lyons Hill. "Healing the Sacred: The Fight to Restore Onondaga Lake and Honor Indigenous Land." *International Journal on Responsibility* 9, no. 1 (2026): article 2. https://doi.org/10.62365/2576-0955.1133. The authors are two of this podcast's hosts, and the series takes its name from the article.
 4. *City of Sherrill v. Oneida Indian Nation of New York*, 544 U.S. 197 (2005). https://tile.loc.gov/storage-services/service/ll/usrep/usrep544/usrep544197/usrep544197.pdf.
 5. Effler, S. W., and R. D. Hennigan. "Onondaga Lake, New York: Legacy of Pollution." *Lake and Reservoir Management* 12, no. 1 (1996): 1–12. https://doi.org/10.1080/07438149609353992.
-6. Frichner, Tonya Gonnella. *Preliminary Study of the Impact on Indigenous Peoples of the International Legal Construct Known as the Doctrine of Discovery*. E/C.19/2010/13. United Nations Economic and Social Council, Permanent Forum on Indigenous Issues, 2010. https://aila.ngo/assets/documents/DOD5.pdf.
+6. Frichner, Tonya Gonnella. *Preliminary Study of the Impact on Indigenous Peoples of the International Legal Construct Known as the Doctrine of Discovery*. E/C.19/2010/13. United Nations Economic and Social Council, Permanent Forum on Indigenous Issues, 2010. https://www.aila.ngo/assets/documents/DOD5.pdf.
 7. Gage, Matilda Joslyn. *Woman, Church & State*. 1893. Project Gutenberg, May 4, 2014. https://www.gutenberg.org/ebooks/45580.
 8. Heath, Joseph J. "The Doctrine of Christian Discovery and Domination: How It Has Been Used by United States Courts to Deny Treaty Rights & Dismiss the Haudenosaunee Land Rights Cases." *Journal for Cultural and Religious Theory* 25, no. 1 (Spring 2026): 51–60. https://jcrt.org/archives/25.1/heath/.
 9. Heath, Joseph J. "The Doctrine of Christian Discovery: Its Fundamental Importance in United States Indian Law and the Need for Its Repudiation and Removal." *Albany Government Law Review* 10, no. 1 (2017): 112–56. https://www.albanygovernmentlawreview.org/article/23984.
@@ -163,7 +163,7 @@ Then the eagles. During the 2020 COVID closure the two listened each morning to 
 - [Skä•noñh Great Law of Peace Center Opens Across from Onondaga Lake](https://lakeback.org/timeline/2015-skanonh/): LakeBack timeline entry on the 2015 opening of the Haudenosaunee cultural center where the guests worked, on the site of the former Sainte Marie among the Iroquois mission.
 - Rine, Holly A. "Onondaga Lake in New York State: Seventeenth Century Origins of a Superfund Site." *Environment and History* 31, no. 3 (2025): 300–304. https://doi.org/10.3828/whpeh.63861480327362. Five-page article that runs from the Great Law of Peace and colonization through industrial mercury discharge to the 2022 eagle nest.
 - Effler, S. W., and R. D. Hennigan. "Onondaga Lake, New York: Legacy of Pollution." *Lake and Reservoir Management* 12, no. 1 (1996): 1–12. https://doi.org/10.1080/07438149609353992. Peer-reviewed scientific overview of the lake's industrial and municipal pollution.
-- [Saving a Sacred Lake: A Century of Pollution Haunts the Haudenosaunee](https://aila.ngo/saving-a-sacred-lake-a-century-of-pollution-haunts-the-haudenosaunee/): AILA excerpt of an *American Indian* magazine profile, with a link to the full article on the pollution history the guests describe.
+- [Saving a Sacred Lake: A Century of Pollution Haunts the Haudenosaunee](https://www.aila.ngo/saving-a-sacred-lake-a-century-of-pollution-haunts-the-haudenosaunee/): AILA excerpt of an *American Indian* magazine profile, with a link to the full article on the pollution history the guests describe.
 - [Sean Kirst: At a sacred place, 'mindblowing' tale of the nesting eagles of Onondaga Lake](https://centralcurrent.org/sean-kirst-at-a-sacred-place-mindblowing-tale-of-the-nesting-eagles-of-onondaga-lake/): Central Current column on the eagles nesting at the Skä•noñh Center and the people who watch over them.
 
 ---
@@ -202,7 +202,7 @@ Vogt then asks what could grow at Maple Bay, a stretch of shore on the northwest
 - [Where Is Maple Bay?](https://lakeback.org/blog/2024-02-19-where-is-maple-bay/): LakeBack post with a map from Neighbors of the Onondaga Nation that places Maple Bay on the northwest side of Onondaga Lake.
 - [FAQ](https://lakeback.org/faq/): The LakeBack campaign's answers on why it seeks Maple Bay and how the land would be used. Its legal claims are the campaign's position.
 - Williams, Kayanesenh Paul. *Kayanerenkó:wa: The Great Law of Peace*. University of Manitoba Press, 2018. Full account of the Great Law, including the Tree of Peace.
-- ['The blood in our veins': Onondagas reignite effort to win back Maple Bay, a foothold on Onondaga Lake](https://aila.ngo/the-blood-in-our-veins-onondagas-reignite-effort-to-win-back-maple-bay-a-foothold-on-onondaga-lake/): AILA excerpt of a Central Current report on the Onondaga Nation's effort to regain Maple Bay.
+- ['The blood in our veins': Onondagas reignite effort to win back Maple Bay, a foothold on Onondaga Lake](https://www.aila.ngo/the-blood-in-our-veins-onondagas-reignite-effort-to-win-back-maple-bay-a-foothold-on-onondaga-lake/): AILA excerpt of a Central Current report on the Onondaga Nation's effort to regain Maple Bay.
 
 ---
 
@@ -277,10 +277,10 @@ The last third tells how the Haudenosaunee Nationals, then called the Iroquois N
 - [Neighbor to Neighbor, Nation to Nation](https://peacecouncil.net/sites/default/files/NOON-booklet-web.pdf): Free booklet of readings on the Onondaga Nation and Central New York, published by Neighbors of the Onondaga Nation. For this episode, read Kent Lyons (Onondaga Nation), "Lacrosse / Dehontjihgw'es: The Creator's Game," pp. 15–16.
 - [Haudenosaunee Nationals](https://www.haudenosauneenationals.com/): Official site of the Haudenosaunee Nationals lacrosse program, which competes internationally under the Haudenosaunee flag.
 - [The Alfie Jacques Ambassador Award](https://alfieaward.com/): Home page for the award honoring the Onondaga stickmaker Alfie Jacques and the sacred roots of lacrosse, with the 2026 recipients.
-- [The Healing Power of Lacrosse](https://aila.ngo/the-healing-power-of-lacrosse/): Event page for a 2022 conversation with Rex Lyons and others about lacrosse and healing.
-- [Wooden Stick Festival](https://aila.ngo/wooden-stick-festival/): Event page for the 2017 Haudenosaunee Wooden Stick Festival, relevant to the wooden stick the episode discusses.
+- [The Healing Power of Lacrosse](https://www.aila.ngo/the-healing-power-of-lacrosse/): Event page for a 2022 conversation with Rex Lyons and others about lacrosse and healing.
+- [Wooden Stick Festival](https://www.aila.ngo/wooden-stick-festival/): Event page for the 2017 Haudenosaunee Wooden Stick Festival, relevant to the wooden stick the episode discusses.
 - Bassett, Sharity L. "Haudenosaunee Women Lacrosse Players: Making Meaning and Embodying Sovereignty." PhD diss., University at Buffalo, State University of New York, 2018. ProQuest (10933543). Dissertation on Haudenosaunee women lacrosse players and sovereignty, a counterpoint to the episode's account of the Nationals.
-- [Roy Simmons Jr. didn't just teach lacrosse. He showed others how to love the game.](https://aila.ngo/roy-simmons-jr-didnt-just-teach-lacrosse-he-showed-others-how-to-love-the-game/): AILA excerpt of a 2025 Daily Orange piece on a Syracuse coach who argued for lacrosse's Indigenous roots.
+- [Roy Simmons Jr. didn't just teach lacrosse. He showed others how to love the game.](https://www.aila.ngo/roy-simmons-jr-didnt-just-teach-lacrosse-he-showed-others-how-to-love-the-game/): AILA excerpt of a 2025 Daily Orange piece on a Syracuse coach who argued for lacrosse's Indigenous roots.
 
 ---
 
@@ -318,9 +318,9 @@ Asked near the end about the campaign to regain part of Onondaga Lake, which cal
 - [Haudenosaunee Nationals](https://www.haudenosauneenationals.com/): Official site of the Haudenosaunee Nationals lacrosse program, which competes internationally under the Haudenosaunee flag.
 - [Healing the Sacred: The Fight to Restore Onondaga Lake and Honor Indigenous Land](https://commons.lib.jmu.edu/ijr/vol9/iss1/2/): Peer-reviewed article in the *International Journal on Responsibility* by Adam DJ Brett and Betty Hill (Lyons), two of this podcast's hosts, arguing for the return of the lake to the Onondaga Nation.
 - Rodriguez, Jeanette, with Iakoiane Wakerahkats:teh. *A Clan Mother's Call: Reconstructing Haudenosaunee Cultural Memory*. State University of New York Press, 2017. Written with a Mohawk clan mother, relevant to the episode's clan mother lesson.
-- ['The blood in our veins': Onondagas reignite effort to win back Maple Bay, a foothold on Onondaga Lake](https://aila.ngo/the-blood-in-our-veins-onondagas-reignite-effort-to-win-back-maple-bay-a-foothold-on-onondaga-lake/): AILA excerpt of a 2025 Central Current report on the effort to regain Maple Bay on the lake shore, one of the campaigns the episode raises.
-- [Onondaga Lake restoration is far from finished](https://aila.ngo/onondaga-lake-restoration-is-far-from-finished/): 2025 letter to the editor arguing that cleanup funds should go to restoring the lake itself.
-- [Saving a Sacred Lake: A Century of Pollution Haunts the Haudenosaunee](https://aila.ngo/saving-a-sacred-lake-a-century-of-pollution-haunts-the-haudenosaunee/): 2021 AILA excerpt of a magazine profile on the lake's pollution history and the reciprocal relationship the Haudenosaunee have with it.
+- ['The blood in our veins': Onondagas reignite effort to win back Maple Bay, a foothold on Onondaga Lake](https://www.aila.ngo/the-blood-in-our-veins-onondagas-reignite-effort-to-win-back-maple-bay-a-foothold-on-onondaga-lake/): AILA excerpt of a 2025 Central Current report on the effort to regain Maple Bay on the lake shore, one of the campaigns the episode raises.
+- [Onondaga Lake restoration is far from finished](https://www.aila.ngo/onondaga-lake-restoration-is-far-from-finished/): 2025 letter to the editor arguing that cleanup funds should go to restoring the lake itself.
+- [Saving a Sacred Lake: A Century of Pollution Haunts the Haudenosaunee](https://www.aila.ngo/saving-a-sacred-lake-a-century-of-pollution-haunts-the-haudenosaunee/): 2021 AILA excerpt of a magazine profile on the lake's pollution history and the reciprocal relationship the Haudenosaunee have with it.
 
 ---
 
@@ -511,7 +511,7 @@ Eaton separates matriarchy, pictured as a circle with children, elders, the sick
 ### Additional Resources
 
 - [Clan Mothers](https://www.onondaganation.org/government/clan-mothers/): The Onondaga Nation's own statement of what a Clan Mother does, to set beside the nineteenth-century observations Eaton describes.
-- [NY Daily News Op-Ed: Haudenosaunee Influence on Women's Rights Movement](https://aila.ngo/ny-daily-news-op-ed-haudenosaunee-influence-on-womens-rights-movement/): AILA's excerpt of a 2020 op-ed by Betty Hill (Lyons) and Sally Roesch Wagner arguing that Stanton, Gage and Mott had seen a matrilineal Haudenosaunee society, with a link to the full piece.
+- [NY Daily News Op-Ed: Haudenosaunee Influence on Women's Rights Movement](https://www.aila.ngo/ny-daily-news-op-ed-haudenosaunee-influence-on-womens-rights-movement/): AILA's excerpt of a 2020 op-ed by Betty Hill (Lyons) and Sally Roesch Wagner arguing that Stanton, Gage and Mott had seen a matrilineal Haudenosaunee society, with a link to the full piece.
 - Rodriguez, Jeanette, with Iakoiane Wakerahkats:teh. *A Clan Mother's Call: Reconstructing Haudenosaunee Cultural Memory*. State University of New York Press, 2017. Covers the role of clan mothers in Haudenosaunee life, relevant to the episode's discussion of matrilineal clans.
 - Gage, Matilda Joslyn. *Woman, Church & State*. 1893. Project Gutenberg, May 4, 2014. https://www.gutenberg.org/ebooks/45580. Gage's own book, which Eaton quotes. Its first chapter treats the Six Nations as keeping traces of the matriarchate.
 - [About](https://www.matildajoslyngage.org/about): The Matilda Joslyn Gage Foundation's biography of Gage, which records her 1893 adoption into the Wolf Clan of the Mohawk Nation, with the Foundation's land acknowledgment of the Onondaga Nation.
@@ -549,14 +549,14 @@ Eaton then gives her account of Gage's 1890 break with Susan B. Anthony and Eliz
 ### Additional Resources
 
 - [Birth of a Nation: Five Warring People Join to Become the Haudenosaunee](https://www.onondaganation.org/history/): The Onondaga Nation's own telling, by Brad Powless, of the founding of the Confederacy, including Jikonhsaseh (the Nation's spelling of Jigonsaseh).
-- [Join Me October 4 to Honor Dr. Sally Roesch Wagner](https://aila.ngo/join-me-october-4-to-honor-dr-sally-roesch-wagner/): A 2026 invitation from Betty Hill (Lyons), which carries short biographies of Gage and Wagner, including *Woman, Church & State* and the "Matilda Effect."
+- [Join Me October 4 to Honor Dr. Sally Roesch Wagner](https://www.aila.ngo/join-me-october-4-to-honor-dr-sally-roesch-wagner/): A 2026 invitation from Betty Hill (Lyons), which carries short biographies of Gage and Wagner, including *Woman, Church & State* and the "Matilda Effect."
 - Gage, Matilda Joslyn. *Woman, Church & State*. 1893. Project Gutenberg, May 4, 2014. https://www.gutenberg.org/ebooks/45580. Gage's own book, and the reading for Question 5.
 - [About](https://www.matildajoslyngage.org/about): The Matilda Joslyn Gage Foundation's biography of Gage, which records her 1893 adoption into the Wolf Clan of the Mohawk Nation and the name Karonienhawi, and the Women's National Liberal Union she formed in 1890.
 - Wagner, Sally Roesch. *Sisters in Spirit: Haudenosaunee (Iroquois) Influence on Early American Feminists*. Native Voices, 2001. Wagner's book, on which the current exhibit in the Gage house's Haudenosaunee room is based.
 - [Neighbor to Neighbor, Nation to Nation](https://peacecouncil.net/sites/default/files/NOON-booklet-web.pdf): Free booklet of readings on the Onondaga Nation and Central New York, published by Neighbors of the Onondaga Nation. For this episode, read Sally Roesch Wagner, "Haudenosaunee Women Inspire 19th Century Feminists," pp. 24–25, her two-page statement of the influence argument.
 - Williams, Kayanesenh Paul. *Kayanerenkó:wa: The Great Law of Peace*. University of Manitoba Press, 2018. Background on the Great Law and the women's roles in governance discussed in the episode.
 - Noel, Jan. "'Fertile with Fine Talk': Ungoverned Tongues among Haudenosaunee Women and Their Neighbors." *Ethnohistory* 57, no. 2 (2010): 201–23. https://doi.org/10.1215/00141801-2009-061. Examines the authority Haudenosaunee women held in governance and the colonial records that describe it.
-- ['The blood in our veins': Onondagas reignite effort to win back Maple Bay, a foothold on Onondaga Lake](https://aila.ngo/the-blood-in-our-veins-onondagas-reignite-effort-to-win-back-maple-bay-a-foothold-on-onondaga-lake/): AILA's 2025 excerpt of a Central Current report on the Onondaga effort to regain Maple Bay, the campaign the host raises.
+- ['The blood in our veins': Onondagas reignite effort to win back Maple Bay, a foothold on Onondaga Lake](https://www.aila.ngo/the-blood-in-our-veins-onondagas-reignite-effort-to-win-back-maple-bay-a-foothold-on-onondaga-lake/): AILA's 2025 excerpt of a Central Current report on the Onondaga effort to regain Maple Bay, the campaign the host raises.
 
 ---
 

@@ -28,6 +28,6 @@ The podcast takes its name from an article published in the International Journa
 
 ## The American Indian Law Alliance
 
-The [American Indian Law Alliance](https://aila.ngo) publishes Healing the Sacred. The podcast sits alongside [LakeBack](https://lakeback.org), the campaign to return Maple Bay on Onondaga Lake.
+The [American Indian Law Alliance](https://www.aila.ngo) publishes Healing the Sacred. The podcast sits alongside [LakeBack](https://lakeback.org), the campaign to return Maple Bay on Onondaga Lake.
 
 All eleven episodes are out now. [Listen to the episodes](/episodes/) or [subscribe in your podcast app](/subscribe/).

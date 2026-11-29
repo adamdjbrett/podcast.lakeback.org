@@ -25,9 +25,9 @@ In this episode, Gaeñ hia uh, Betty Lyons Hill, Executive Director of the Ameri
 ## Further resources
 
 - [Haudenosaunee Nationals](https://www.haudenosauneenationals.com/): Official site of the Haudenosaunee Nationals lacrosse program, which competes internationally under the Haudenosaunee flag.
-- [The Healing Power of Lacrosse](https://aila.ngo/the-healing-power-of-lacrosse/): Event page for a 2022 conversation with Rex Lyons and others about lacrosse and healing, relevant to the medicine game.
-- [Roy Simmons Jr. didn’t just teach lacrosse. He showed others how to love the game.](https://aila.ngo/roy-simmons-jr-didnt-just-teach-lacrosse-he-showed-others-how-to-love-the-game/): Short 2025 post on a coach who advocated for lacrosse’s Indigenous roots, with a link to a longer article.
-- [Wooden Stick Festival](https://aila.ngo/wooden-stick-festival/): Event page for the 2017 Haudenosaunee Wooden Stick Festival, relevant to the wooden stick the episode discusses.
+- [The Healing Power of Lacrosse](https://www.aila.ngo/the-healing-power-of-lacrosse/): Event page for a 2022 conversation with Rex Lyons and others about lacrosse and healing, relevant to the medicine game.
+- [Roy Simmons Jr. didn’t just teach lacrosse. He showed others how to love the game.](https://www.aila.ngo/roy-simmons-jr-didnt-just-teach-lacrosse-he-showed-others-how-to-love-the-game/): Short 2025 post on a coach who advocated for lacrosse’s Indigenous roots, with a link to a longer article.
+- [Wooden Stick Festival](https://www.aila.ngo/wooden-stick-festival/): Event page for the 2017 Haudenosaunee Wooden Stick Festival, relevant to the wooden stick the episode discusses.
 - Bassett, Sharity L. "Haudenosaunee Women Lacrosse Players: Making Meaning and Embodying Sovereignty." PhD diss., University at Buffalo, State University of New York, 2018. Covers lacrosse and Haudenosaunee sovereignty, relevant to the episode’s themes of cultural identity and the Nationals.
 - Williams, Kayanesenh Paul. *Kayanerenkó:wa: The Great Law of Peace*. University of Manitoba Press, 2018. Background on the Haudenosaunee constitution, useful for the episode’s account of Haudenosaunee governance and the Nationals.
 - [The Cultural Landscape of Onondaga Lake](https://onondagalakehistoricalecology.weebly.com/the-cultural-landscape-of-onondaga-lake.html): Describes how Native peoples used the lake’s wetlands and forests for food, medicine, and materials, relevant to the episode’s discussion of the natural world.

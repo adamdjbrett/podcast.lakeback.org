@@ -31,7 +31,7 @@ In this episode, Gaeñ hia uh, Betty Lyons Hill, Executive Director of the Ameri
 - [Onondaga Nation Land Rights Complaint](https://doctrineofdiscovery.org/onondaga-nation-land-rights/): The Nation's complaint seeking healing between the Onondaga and their neighbors.
 - [Onondaga Nation v. NY](https://doctrineofdiscovery.org/onondaga-nation-v-ny/): Court ruling on the land rights action.
 - [The Haudenosaunee (Iroquois) Great Binding Peace](https://outcome.doctrineofdiscovery.org/ecozoic/essay1/haudenosaunee-great-binding-peace/): Essay on the Great Law in the Outcome archive.
-- [Onondaga 'LakeBack' protest shades arrival of Seneca Chief with history of harm](https://aila.ngo/onondaga-lakeback-protest-shades-arrival-of-seneca-chief-with-history-of-harm/): News report that includes Tadodaho Sid Hill at a LakeBack banner action.
+- [Onondaga 'LakeBack' protest shades arrival of Seneca Chief with history of harm](https://www.aila.ngo/onondaga-lakeback-protest-shades-arrival-of-seneca-chief-with-history-of-harm/): News report that includes Tadodaho Sid Hill at a LakeBack banner action.
 - [Healing the Sacred: The Fight to Restore Onondaga Lake and Honor Indigenous Land](https://outcome.doctrineofdiscovery.org/ijr/essay2/healing-the-sacred/): Article on the Nation's petition to the Organization of American States.
 - Williams, Kayanesenh Paul. *Kayanerenkó:wa: The Great Law of Peace*. University of Manitoba Press, 2018. Book-length account of the Great Law and the Peacemaker.
 - Rine, Holly A. "Onondaga Lake in New York State: Seventeenth Century Origins of a Superfund Site." *Environment and History* 31(3), 2025. Connects the Peacemaker story, Jesuit arrival and later pollution.

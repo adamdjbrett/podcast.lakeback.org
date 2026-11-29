@@ -25,10 +25,10 @@ In this episode, Gaeñ hia uh, Betty Lyons Hill, Executive Director of the Ameri
 ## Further resources
 
 - [Neighbor to Neighbor, Nation to Nation](https://peacecouncil.net/sites/default/files/NOON-booklet-web.pdf): Free educational booklet (PDF) of readings about the relationship between the Onondaga Nation and Central New York.
-- [Healing the Sacred: The Fight to Restore Onondaga Lake and Honor Indigenous Land](https://aila.ngo/healing-the-sacred-the-fight-to-restore-onondaga-lake-and-honor-indigenous-land/): AILA post on the lake restoration and land return themes the episode takes up.
-- [Onondaga Lake restoration is far from finished](https://aila.ngo/onondaga-lake-restoration-is-far-from-finished/): 2025 news item on what the Superfund cleanup has and has not addressed.
-- [Return land on Onondaga Lake to the Onondaga Nation](https://aila.ngo/return-land-on-onondaga-lake-to-the-onondaga-nation/): Letters supporting land return, with context on the Tully Valley acreage returned to the Nation.
-- [Celebrating Historic Onondaga Land Return Event & Fundraiser for Land Care](https://aila.ngo/celebrating-historic-onondaga-land-return-event-and-fundraiser-for-land-care/): Event notice on the land return and care of the returned land.
+- [Healing the Sacred: The Fight to Restore Onondaga Lake and Honor Indigenous Land](https://www.aila.ngo/healing-the-sacred-the-fight-to-restore-onondaga-lake-and-honor-indigenous-land/): AILA post on the lake restoration and land return themes the episode takes up.
+- [Onondaga Lake restoration is far from finished](https://www.aila.ngo/onondaga-lake-restoration-is-far-from-finished/): 2025 news item on what the Superfund cleanup has and has not addressed.
+- [Return land on Onondaga Lake to the Onondaga Nation](https://www.aila.ngo/return-land-on-onondaga-lake-to-the-onondaga-nation/): Letters supporting land return, with context on the Tully Valley acreage returned to the Nation.
+- [Celebrating Historic Onondaga Land Return Event & Fundraiser for Land Care](https://www.aila.ngo/celebrating-historic-onondaga-land-return-event-and-fundraiser-for-land-care/): Event notice on the land return and care of the returned land.
 - [The Cultural Landscape of Onondaga Lake](https://onondagalakehistoricalecology.weebly.com/the-cultural-landscape-of-onondaga-lake.html): Local history and ecology of the lake, including Onondaga presence there and its role in cleanup.
 - Perreault, Tom, Sarah Wraight, and Meredith Perreault. "Environmental Injustice in the Onondaga Lake Waterscape, New York State, USA." *Water Alternatives* 5, no. 2 (2012): 485-506. Peer-reviewed look at pollution, remediation, and Onondaga claims.
 - Effler, S. W., and R. D. Hennigan. "Onondaga Lake, New York: Legacy of Pollution." *Lake and Reservoir Management* 12, no. 1 (1996): 1-12. Scientific overview of the lake's contamination history.
