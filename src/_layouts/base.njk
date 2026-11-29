@@ -10,6 +10,8 @@
     {% include "head/css-inline.njk" %}
     {% include "head/preloads.njk" %}
     {% include "head/meta-info.njk" %}
+    <link href="/pagefind/pagefind-component-ui.css" rel="stylesheet">
+    <script src="/pagefind/pagefind-component-ui.js" type="module"></script>
   </head>
 
   <body class="{{ layout }}">
@@ -19,5 +21,8 @@
     <main id="main" tabindex="-1"{% if pagefind != false %} data-pagefind-body{% endif %}>{{ content | safe }}</main>
 
     {% include "partials/footer.njk" %}
+
+    {# Site-wide search dialog; the header's <pagefind-modal-trigger> and Control+K / Command+K (site.js) open it. #}
+    <pagefind-modal reset-on-close></pagefind-modal>
   </body>
 </html>

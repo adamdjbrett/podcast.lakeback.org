@@ -18,7 +18,11 @@
     <nav class="mainnav" aria-label="{{ meta.navigation.ariaTop }}">
       <ul class="cluster" role="list">
         {% for item in navigation.top %}
+          {% if item.url == "/search/" %}
+          <li><pagefind-modal-trigger compact placeholder="{{ item.text }}"></pagefind-modal-trigger><noscript><a href="{{ item.url }}">{{ item.text }}</a></noscript></li>
+          {% else %}
           <li><a href="{{ item.url }}" {{ helpers.getLinkActiveState(item.url, page.url) | safe }}>{{ item.text }}</a></li>
+          {% endif %}
         {% endfor %}
         <li><a class="button" data-button-variant="primary" href="{{ navigation.top[0].url }}">{{ home.hero.primaryAction }}</a></li>
       </ul>

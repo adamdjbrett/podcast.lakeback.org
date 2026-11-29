@@ -1,18 +1,24 @@
-/* Pagefind's default UI, dressed in the site's tokens. */
-#search {
-  --pagefind-ui-scale: 1;
-  --pagefind-ui-primary: var(--color-text);
-  --pagefind-ui-text: var(--color-text);
-  --pagefind-ui-background: var(--color-sheet);
-  --pagefind-ui-border: var(--color-rule-2);
-  --pagefind-ui-tag: var(--color-paper-2);
-  --pagefind-ui-border-width: 1px;
-  --pagefind-ui-border-radius: var(--radius-sheet);
-  --pagefind-ui-font: var(--font-base);
-  min-block-size: 4rem; /* holds the space before the script runs */
+/* Pagefind Component UI in the site's tokens (they follow the theme through light-dark()).
+   Imported unlayered with html:root so it beats Pagefind's own :root defaults. */
+html:root {
+  --pf-text: var(--color-text);
+  --pf-text-secondary: var(--color-quiet);
+  --pf-text-muted: var(--color-quiet);
+  --pf-background: var(--color-sheet);
+  --pf-border: var(--color-rule-2);
+  --pf-border-focus: var(--color-text);
+  --pf-hover: var(--color-paper-2);
+  --pf-skeleton: var(--color-paper-2);
+  --pf-skeleton-shine: var(--color-sheet);
+  --pf-mark: var(--color-text);
+  --pf-font: var(--font-base);
 }
 
-#search .pagefind-ui__search-input::placeholder {
-  color: var(--color-quiet);
-  opacity: 1;
+/* Pagefind resets its elements with `all: initial`, which drops color-scheme; light-dark() then follows the OS, not the site theme. */
+html :is(pagefind-modal, pagefind-modal-trigger, pagefind-input, pagefind-summary, pagefind-results, pagefind-searchbox) {
+  color-scheme: inherit;
+}
+
+#search {
+  min-block-size: 4rem; /* holds the space before the script runs */
 }

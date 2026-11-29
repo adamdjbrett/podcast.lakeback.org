@@ -19,7 +19,7 @@
 @import 'blocks/home.css' layer(blocks);
 @import 'blocks/lake.css' layer(blocks);
 @import 'blocks/prose.css' layer(blocks);
-@import 'blocks/search.css' layer(blocks);
+@import 'blocks/search.css'; /* unlayered: must beat Pagefind's :root defaults */
 @import 'blocks/sheet.css' layer(blocks);
 @import 'blocks/site-footer.css' layer(blocks);
 @import 'blocks/site-header.css' layer(blocks);

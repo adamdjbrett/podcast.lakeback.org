@@ -1,12 +1,14 @@
 // Inlined on every page, with the theme switch.
 
-// Control+K / Command+K opens search from anywhere.
+// Control+K / Command+K opens the search dialog from anywhere. Pagefind binds only the platform key, so this covers
+// the other one; before the dialog script has loaded it falls back to the search page.
 document.addEventListener('keydown', event => {
-  if ((event.metaKey || event.ctrlKey) && event.key.toLowerCase() === 'k') {
-    event.preventDefault();
-    if (location.pathname === '/search/') document.querySelector('#search input')?.focus();
-    else location.href = '/search/';
-  }
+  if (event.defaultPrevented || !(event.metaKey || event.ctrlKey) || event.key.toLowerCase() !== 'k') return;
+  if (event.target.closest?.('input, textarea, [contenteditable]')) return;
+  event.preventDefault();
+  const modal = document.querySelector('pagefind-modal');
+  if (customElements.get('pagefind-modal') && modal) modal.open();
+  else location.href = '/search/';
 });
 
 document.addEventListener('DOMContentLoaded', () => {

@@ -44,7 +44,7 @@
   },
   "search": {
     "label": "Search this site",
-    "hint": "Press Control+K, or Command+K on a Mac, from any page to come here.",
+    "hint": "Press Control+K or Command+K on any page to search from there.",
     "noscript": "Search needs JavaScript. Every page is also listed in the sitemap."
   },
   "notFound": {

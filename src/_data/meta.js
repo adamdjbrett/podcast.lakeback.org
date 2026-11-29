@@ -231,7 +231,8 @@ export const jsonLd = (m, p = {url: '/'}, episodes = [], pages = []) => {
       hasPart: parts.length ? parts : undefined
     },
     m.author.organization,
-    ...aila.people,
+    // a bio page defines its own person in full (ProfilePage below), so leave that one out here
+    ...aila.people.filter(n => n["@id"] !== `${page}#person`),
     {
       '@type': 'ScholarlyArticle', '@id': ids.article, name: article.title, url: article.url, sameAs: ids.article,
       identifier: {'@type': 'PropertyValue', propertyID: 'DOI', value: article.doi},
