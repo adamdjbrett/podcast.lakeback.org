@@ -1,5 +1,6 @@
 import guideCitation from './guideCitation.js'; // the curriculum guide's title and authors for the JSON-LD
 import aila from './aila.json' with {type: 'json'}; // AILA's NGO node and staff/board Person nodes
+import chapters from './chapters.json' with {type: 'json'};
 import courseData from '../pages/course/course.11tydata.js'; // guideSections (the /course/<section>/ pages) and the index description
 
 // The production address is fixed: the canonical URLs and the podcast feed must never carry a preview hostname.
@@ -269,6 +270,7 @@ export const jsonLd = (m, p = {url: '/'}, episodes = [], pages = []) => {
   if (p.layout === 'episode') {
     const time = isoDuration(p.duration);
     const transcript = p.transcript ? m.url + p.transcript : undefined; // the HTML transcript page
+    const episodeChapters = chapters.find(item => item.episode === Number(p.episode))?.chapters;
     const person = name => {
       const bio = (p.bios || []).find(b => b.data.name === name)?.url; // same match as the bioUrl filter
       return bio ? {'@type': 'Person', '@id': `${m.url}${bio}#person`, name, url: m.url + bio} : {'@type': 'Person', name};
@@ -277,6 +279,9 @@ export const jsonLd = (m, p = {url: '/'}, episodes = [], pages = []) => {
       '@type': 'PodcastEpisode', '@id': `${page}#episode`, url: page, mainEntityOfPage: page,
       name: p.title, description: p.description, episodeNumber: p.episode, identifier: doiId(p.doi),
       datePublished: ymd(p.date), inLanguage: m.lang, timeRequired: time,
+      hasPart: episodeChapters?.length
+        ? episodeChapters.map(chapter => ({'@type': 'Clip', name: chapter.title, startOffset: seconds(chapter.start_time)}))
+        : undefined,
       partOfSeries: ref(ids.podcast), publisher: ref(ids.org), copyrightHolder: ref(ids.org), license: m.license.url,
       creator: p.host ? person(p.host) : ref(ids.org),
       contributor: p.guests?.length ? p.guests.map(person) : undefined,
