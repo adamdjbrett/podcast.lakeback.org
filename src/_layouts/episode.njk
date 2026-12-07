@@ -52,6 +52,12 @@ layout: base
     </section>
   {% endif %}
 
+  <section class="episode__updoot" aria-labelledby="updoot-h">
+    <h2 id="updoot-h">{{ l.updoot }}</h2>
+    <script src="https://neatstats.net/updoot.js" defer crossorigin></script>
+    <span class="updoot" data-emoji="❤️‍🩹"></span>
+  </section>
+
   <nav class="episode__pager | grid" aria-label="{{ l.pager }}">
     {# collections.episodes is newest first, so the next index is the earlier episode #}
     {% set older = collections.episodes | getNextCollectionItem %}

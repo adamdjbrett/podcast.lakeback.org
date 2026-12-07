@@ -63,6 +63,28 @@
   margin-block-start: var(--space-xl);
 }
 
+.episode__updoot {
+  --flow-space: var(--space-xl);
+  text-align: center;
+}
+
+.episode__updoot .updoot {
+  justify-content: center;
+  /* The widget injects unlayered styles, which otherwise override this layer. */
+  margin: 0 !important;
+  padding-inline: .4rem !important;
+}
+
+.episode__updoot .updoot_inner {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.episode__updoot .updoot_emoji {
+  font-size: calc(1em + 4px) !important;
+}
+
 .citation h2 {
   font-size: var(--size-step-1);
 }
