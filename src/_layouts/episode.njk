@@ -16,8 +16,10 @@ layout: base
     <div><dt>{{ l.published }}</dt><dd class="num"><time class="dt-published" datetime="{{ page.date | isoDate }}">{{ page.date | readableDate }}</time></dd></div>
     {% if duration %}<div><dt>{{ l.length }}</dt><dd class="num">{{ duration }}</dd></div>{% endif %}
     {% macro person(name) %}{% set href = name | bioUrl(collections.bios) %}{% if href %}<a href="{{ href }}">{{ name }}</a>{% else %}{{ name }}{% endif %}{% endmacro %}
-    {% if host %}<div><dt>{{ l.host }}</dt><dd>{{ person(host) }}</dd></div>{% endif %}
-    {% if guests and guests.length %}<div><dt>{{ l.guests }}</dt><dd>{% for g in guests %}{{ person(g) }}{% if not loop.last %}, {% endif %}{% endfor %}</dd></div>{% endif %}
+    {# host = p-author h-card, guest = p-category h-card; photo and note come from the bio when there is one #}
+    {% macro card(name, prop) %}{% set href = name | bioUrl(collections.bios) %}{% if href %}{% for b in collections.bios %}{% if b.data.name == name %}<a class="{{ prop }} h-card" href="{{ meta.url }}{{ href }}"><span class="p-name">{{ name }}</span><data class="u-url" value="{{ meta.url }}{{ href }}"></data>{% if b.data.avatar %}<img class="u-photo" src="{{ b.data.avatar }}" alt="" hidden>{% endif %}{% if b.data.bio %}<span class="p-note" hidden>{{ b.data.bio }}</span>{% endif %}</a>{% endif %}{% endfor %}{% else %}<span class="{{ prop }} h-card"><span class="p-name">{{ name }}</span></span>{% endif %}{% endmacro %}
+    {% if host %}<div><dt>{{ l.host }}</dt><dd>{{ card(host, 'p-author') }}</dd></div>{% endif %}
+    {% if guests and guests.length %}<div><dt>{{ l.guests }}</dt><dd>{% for g in guests %}{{ card(g, 'p-category') }}{% if not loop.last %}, {% endif %}{% endfor %}</dd></div>{% endif %}
     <div><dt>{{ l.music }}</dt><dd>{{ person('Chris Thomas') }}</dd></div>
     <div><dt>{{ l.publisher }}</dt><dd><a class="p-author h-card no-indicator" rel="author" href="{{ meta.author.website }}"><span class="p-name">{{ meta.author.name }}</span></a></dd></div>
   </dl>
@@ -25,11 +27,14 @@ layout: base
   {% if buzzsprout %}
     {# Buzzsprout's oEmbed iframe, built from the episode ID; the fixed height reserves its space #}
     <iframe class="episode__player" src="https://www.buzzsprout.com/2667694/episodes/{{ buzzsprout }}?client_source=small_player&amp;iframe=true&amp;color={{ meta.podcast.buzzsprout.color }}" width="100%" height="200" scrolling="no" loading="lazy" title="{{ l.player }}: {{ title }}"></iframe>
+    {% if audio.url %}<a class="u-audio" href="{{ audio.url }}" hidden>{{ l.download }}</a>{% endif %}
   {% elif audio.url %}
     <audio class="episode__audio u-audio" controls preload="none" src="{{ audio.url }}">
       <a href="{{ audio.url }}">{{ l.download }}</a>
     </audio>
   {% endif %}
+
+  {% if tags %}<span hidden>{% for t in tags %}<data class="p-category" value="{{ t }}"></data>{% endfor %}</span>{% endif %}
 
   <div class="e-content | flow">{{ content | safe }}</div>
 

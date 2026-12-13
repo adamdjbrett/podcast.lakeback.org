@@ -7,6 +7,8 @@ layout: base
   {% if avatar_credit %}<p class="avatar-credit" style="font-size: var(--size-step-min-1); color: var(--color-quiet)">{% if avatar_credit_url %}<a href="{{ avatar_credit_url }}">{{ avatar_credit }}</a>{% else %}{{ avatar_credit }}{% endif %}</p>{% endif %}
   <h1 class="p-name">{{ name }}</h1>
   <a class="u-url u-uid" href="{{ meta.url }}{{ page.url }}" hidden>{{ name }}</a>
+  {% if jobTitle %}<span class="p-job-title" hidden>{{ jobTitle }}</span>{% endif %}
+  {% if affiliation %}<span class="p-org" hidden>{{ affiliation }}</span>{% endif %}
   {% if bio %}<p class="p-note lead">{{ bio }}</p>{% endif %}
   <div class="flow">{{ content | safe }}</div>
   {% if links and links.length %}

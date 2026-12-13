@@ -11,6 +11,18 @@ headTitle: 'Healing the Sacred Podcast: Restoring Onondaga Lake through Story, C
 {% set followRows %}{% include "partials/directory-rows.njk" %}{% endset %}
 {% set moreServices %}<a class="button" data-ghost-button href="/subscribe/">{{ home.subscribe.more | replace("{n}", meta.podcast.directories.length) }} <span aria-hidden="true">→</span></a>{% endset %}
 
+{# the podcast's representative h-card: its address is the canonical home URL; AILA nested as the org #}
+<div class="h-card" hidden>
+  <span class="p-name">{{ meta.siteName }}</span>
+  <a class="u-url u-uid" href="{{ meta.url }}{{ page.url }}">{{ meta.siteName }}</a>
+  <img class="u-photo" src="{{ meta.url }}{{ meta.cover }}" alt="">
+  <span class="p-note">{{ meta.podcast.description }}</span>
+  {% for d in meta.podcast.directories %}<a class="u-url" rel="me" href="{{ d.url }}">{{ d.name }}</a>{% endfor %}
+  <a class="u-url" rel="me" href="{{ meta.links.mastodon }}">Mastodon</a>
+  <a class="u-url" href="{{ meta.links.lakeback }}/">LakeBack</a>
+  <a class="p-org h-card" href="{{ meta.author.organization.url }}"><span class="p-name">{{ meta.author.name }}</span></a>
+</div>
+
 <section class="hero | wrapper region" aria-labelledby="hero-h" style="--wrapper-width: 90rem">
   <div class="hero__grid">
     <div class="hero__head | flow">
