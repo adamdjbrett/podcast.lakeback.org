@@ -1,0 +1,52 @@
+<!--
+DRAFT. Not built: src/_drafts/ is ignored by Eleventy.
+Distribution: Religion News Service press release, and email to the LakeBack list only.
+Fill every [BRACKET] before sending. Quotes are placeholders on purpose: nobody has been quoted yet.
+-->
+
+**FOR IMMEDIATE RELEASE**
+[RELEASE DATE]
+
+**Contact:** American Indian Law Alliance, [aila@aila.ngo](mailto:aila@aila.ngo), [PHONE]
+
+# American Indian Law Alliance Releases *Healing the Sacred*, an Eleven-Episode Podcast on Onondaga Lake
+
+*Onondaga Nation citizens, Haudenosaunee leaders, and their neighbors tell the story of the lake where the Great Law of Peace was established. A curriculum guide for instructors accompanies the series.*
+
+**[CITY, N.Y.]** The American Indian Law Alliance (AILA) has released *Healing the Sacred: Restoring Onondaga Lake through Story, Ceremony, and Public Scholarship*, a podcast of eleven episodes about Onondaga Lake in Central New York. The series is funded by AILA and, in part, by the inaugural Public Scholarship Grant of the American Academy of Religion (AAR).
+
+Onondaga Lake is the sacred site where Gayanashagowa, the Great Law of Peace, was established. Industrial pollution desecrated it. The Onondaga Nation, one of the six nations of the Haudenosaunee Confederacy, filed a land rights action in federal court in 2005. United States courts dismissed it. In 2014 the Nation took its case to the Inter-American Commission on Human Rights, a body of the Organization of American States.
+
+The podcast tells that story in the words of the people who carry it. Hosts Betty Hill (Lyons), Patricia Nolan Vogt, and Adam DJ Brett talk with Onondaga Nation citizens, the Tadodaho of the Haudenosaunee Confederacy, the Nation's General Counsel, a Tuscarora historian, and the director of the Matilda Joslyn Gage Foundation. The guests describe how bald eagles came back to nest on the shore and why lacrosse is a medicine game. They explain what the Peacemaker taught at the lake, what the Two Row Wampum asks of treaty partners, and what Matilda Joslyn Gage learned from Haudenosaunee women.
+
+"[QUOTE from Betty Hill (Lyons) on why AILA made the series and what returning the lake would mean]," said Gaeñ hia uh, Betty Hill (Lyons) (Onondaga Nation, Snipe Clan), President and Executive Director of the American Indian Law Alliance.
+
+"[QUOTE from Adam DJ Brett or Patricia Nolan Vogt on recording the conversations, or on teaching with them]," said [NAME, TITLE].
+
+## The guests
+
+- **Tina Thomas** (Onondaga Nation, Eel Clan) and **Sarah Shute**, formerly of the Skä•noñh Great Law of Peace Center, on the first bald eagle nest on record at the lake. Episodes 1 and 2.
+- **Jake Edwards** (Onondaga Nation, Eel Clan) on the lake he knew as a child and the Ganohé:nio, the Thanksgiving Address. Episode 3.
+- **De Ho Wih Da Dis, Rex Lyons** (Onondaga Nation, Eel Clan) on lacrosse and the Haudenosaunee Nationals. Episodes 4 and 5.
+- **Tadodaho Sidney Hill**, Tadodaho of the Haudenosaunee Confederacy, on the Peacemaker and the lake. Episode 6.
+- **Joseph J. Heath**, General Counsel for the Onondaga Nation, on the land rights action and the cleanup. Episodes 7 and 8.
+- **Richard W. Hill Sr.** (Tuscarora Nation, Beaver Clan) on the Great Law, wampum, and the Two Row. Episode 9.
+- **Ciarrai Eaton**, Executive Director of the Matilda Joslyn Gage Foundation, on Gage and the Haudenosaunee. Episodes 10 and 11.
+
+## Made to be taught
+
+Each episode page carries show notes, discussion questions, further resources, a transcript, and a citation in Chicago, RIS, CSL JSON, and BibTeX formats. A curriculum guide written by Adam DJ Brett and Betty Hill (Lyons) gives instructors a description, five discussion questions, and additional resources for every episode. It is written for courses in religious studies, Indigenous studies, environmental studies, law, history, and gender studies. The podcast's content is licensed under CC BY 4.0.
+
+The series takes its name from an article by Brett and Hill (Lyons), "[Healing the Sacred: The Fight to Restore Onondaga Lake and Honor Indigenous Land](https://commons.lib.jmu.edu/ijr/vol9/iss1/2/)," published in the *International Journal on Responsibility*. Like the article, the podcast holds that returning Onondaga Lake to the Onondaga Nation is a vital step toward restoring this sacred place and toward healing for its people, the surrounding communities, and the natural world.
+
+## Listen
+
+- Episodes and transcripts: [podcast.lakeback.org](https://podcast.lakeback.org)
+- Podcast feed: `https://podcast.lakeback.org/feed/feed.rss`
+- Curriculum guide, to read online or download as a PDF: [podcast.lakeback.org/course](https://podcast.lakeback.org/course/)
+
+## About the American Indian Law Alliance
+
+The [American Indian Law Alliance](https://aila.ngo) publishes *Healing the Sacred*. The podcast sits alongside [LakeBack](https://lakeback.org), the campaign to return Maple Bay on Onondaga Lake to the Onondaga Nation. [REPLACE WITH AILA'S STANDARD BOILERPLATE]
+
+###

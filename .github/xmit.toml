@@ -1,0 +1,36 @@
+404 = "404.html"
+
+[[redirects]]
+from = '^/feed\.xml$'
+to = "/feed/feed.rss"
+permanent = true
+
+[[headers]]
+on = '^/assets/citations/'
+name = "Content-Disposition"
+value = "attachment"
+
+[[headers]]
+on = '^/assets/fonts/'
+name = "Cache-Control"
+value = "public, max-age=31536000, immutable"
+
+[[headers]]
+on = '^/sw\.js$'
+name = "Cache-Control"
+value = "no-cache"
+
+[[headers]]
+on = '^/sw\.js$'
+name = "Content-Type"
+value = "application/javascript; charset=utf-8"
+
+[[headers]]
+on = '^/site\.webmanifest$'
+name = "Cache-Control"
+value = "no-cache"
+
+[[headers]]
+on = '^/site\.webmanifest$'
+name = "Content-Type"
+value = "application/manifest+json"

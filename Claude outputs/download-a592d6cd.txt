@@ -1,0 +1,73 @@
+<!--
+DRAFT. Not built: src/_drafts/ is ignored by Eleventy.
+[@AAR] is a placeholder: the handle differs by platform, so confirm it on each one before posting.
+No hashtags or emoji, on purpose. Every short post is under 280 characters with the link counted in full.
+-->
+
+# Social media posts: Healing the Sacred
+
+## Launch
+
+**Short (X, Bluesky, Mastodon, Threads)**
+
+> Onondaga Lake is the sacred site where the Great Law of Peace was established. Healing the Sacred is a new podcast about the lake, told by Onondaga Nation citizens, Haudenosaunee leaders, and their neighbors. Eleven episodes. https://podcast.lakeback.org
+
+**Long (Facebook, LinkedIn, Instagram caption)**
+
+> Onondaga Lake is the sacred site where Gayanashagowa, the Great Law of Peace, was established. Industry polluted it. The Onondaga Nation is asking for it back.
+>
+> Healing the Sacred is a new podcast from the American Indian Law Alliance about the lake and the people responsible for it. Across eleven episodes, Betty Hill (Lyons), Patricia Nolan Vogt, and Adam DJ Brett talk with Onondaga Nation citizens, the Tadodaho of the Haudenosaunee Confederacy, the Nation's General Counsel, a Tuscarora historian, and the director of the Matilda Joslyn Gage Foundation.
+>
+> Every episode has a transcript, discussion questions, and further reading. There is a curriculum guide for teachers too.
+>
+> The series was funded by AILA and, in part, by the inaugural Public Scholarship Grant of the American Academy of Religion. Thank you, [@AAR].
+>
+> Listen: https://podcast.lakeback.org
+
+## Thanking AAR
+
+> Healing the Sacred was funded in part by the inaugural Public Scholarship Grant of the American Academy of Religion. Thank you, [@AAR]. All eleven episodes, with transcripts and discussion questions, are at https://podcast.lakeback.org
+
+## Curriculum guide
+
+> Teaching religion, Indigenous studies, environmental studies, law, history, or gender studies? The Healing the Sacred curriculum guide has a description, five discussion questions, and resources for each of the eleven episodes. https://podcast.lakeback.org/course [@AAR]
+
+## At the Annual Meeting
+
+**From Adam's account**
+
+> I am at the AAR Annual Meeting with flyers for Healing the Sacred, the podcast about Onondaga Lake that Betty Hill (Lyons), Patricia Nolan Vogt, and I made at the American Indian Law Alliance. Come find me, or listen at https://podcast.lakeback.org [@AAR]
+
+**From the AILA account**
+
+> At the AAR Annual Meeting? Look for Adam DJ Brett and ask for a Healing the Sacred flyer. Eleven episodes on Onondaga Lake, with a curriculum guide for your classroom. https://podcast.lakeback.org [@AAR]
+
+## One post per conversation
+
+**Episodes 1 and 2**
+
+> Tina Thomas and Sarah Shute tell Patricia Nolan Vogt how bald eagles built the first nest on record at Onondaga Lake, and what the eagle guards in the Great Law of Peace. Healing the Sacred, episodes 1 and 2. https://podcast.lakeback.org
+
+**Episode 3**
+
+> Jake Edwards of the Onondaga Nation Eel Clan remembers the waste pumped into Onondaga Lake when he was a child. He talks with Betty Hill (Lyons) about the Ganohé:nio and the Doctrine of Discovery. Healing the Sacred, episode 3. https://podcast.lakeback.org
+
+**Episodes 4 and 5**
+
+> Rex Lyons on wooden sticks, the medicine game, and how the Haudenosaunee Nationals began. Two conversations with Betty Hill (Lyons) about lacrosse and sovereignty. Healing the Sacred, episodes 4 and 5. https://podcast.lakeback.org
+
+**Episode 6**
+
+> Tadodaho Sidney Hill explains his title, how the Peacemaker brought the Great Law of Peace to the five nations, and the Onondaga Nation's 2005 land rights action. Healing the Sacred, episode 6. https://podcast.lakeback.org
+
+**Episodes 7 and 8**
+
+> Joseph J. Heath, General Counsel for the Onondaga Nation, on the 2005 land rights action, its dismissal in U.S. courts, and what the Superfund cleanup left in Onondaga Lake. Healing the Sacred, episodes 7 and 8. https://podcast.lakeback.org
+
+**Episode 9**
+
+> Richard W. Hill Sr., Tuscarora artist and historian, on hearing the Great Law recited at Onondaga, on wampum, and on what the Two Row asks of treaty partners. Healing the Sacred, episode 9. https://podcast.lakeback.org
+
+**Episodes 10 and 11**
+
+> Ciarrai Eaton of the Matilda Joslyn Gage Foundation on coverture, matrilineal clans, and what Gage learned from Haudenosaunee women. Healing the Sacred, episodes 10 and 11. https://podcast.lakeback.org
