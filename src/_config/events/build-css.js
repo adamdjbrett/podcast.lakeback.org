@@ -8,7 +8,7 @@ export const buildAllCss = async () => {
     bundle: true,
     minify: true,
     write: false,
-    external: ['/assets/*'], // fonts and icons are served from dist, not inlined
+    external: ['/assets/*'], // fonts and icons are served from _site, not inlined
     target: ['chrome123', 'firefox120', 'safari17.5'] // the light-dark() baseline; esbuild adds the prefixes these still need
   });
   await fs.mkdir('src/_includes/css', {recursive: true});

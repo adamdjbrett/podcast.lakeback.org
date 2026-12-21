@@ -23,7 +23,7 @@ jobs:
           node-version: 24
       - run: npm ci --no-audit --no-fund
       - run: npm run build
-      - run: cp .github/xmit.toml dist/xmit.toml
-      - run: npx --yes @xmit.co/xmit@0.5.2-0 podcast.lakeback.org@268 dist
+      - run: cp .github/xmit.toml _site/xmit.toml
+      - run: npx --yes @xmit.co/xmit@0.5.2-0 podcast.lakeback.org@268 _site
         env:
           XMIT_KEY: ${{ secrets.XMIT_KEY }}

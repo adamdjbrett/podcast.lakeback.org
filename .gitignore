@@ -1,6 +1,6 @@
 .DS_Store
 node_modules
-dist
+_site
 src/_includes/css
 src/_includes/scripts
 .env

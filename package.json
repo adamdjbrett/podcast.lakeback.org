@@ -10,8 +10,8 @@
     "node": ">=22"
   },
   "scripts": {
-    "clean": "rm -rf dist src/_includes/css src/_includes/scripts",
-    "dev": "ELEVENTY_ENV=development eleventy --serve --port=${PORT:-8080}",
+    "clean": "rm -rf _site src/_includes/css src/_includes/scripts",
+    "dev": "ELEVENTY_ENV=development eleventy --serve --port=8080",
     "build": "npm run clean && ELEVENTY_ENV=production eleventy",
     "bios:webp": "node src/_config/scripts/bios-to-webp.mjs",
     "buzz": "node --env-file-if-exists=../.env src/_config/scripts/buzzsprout.mjs",

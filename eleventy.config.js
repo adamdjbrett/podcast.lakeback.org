@@ -49,7 +49,7 @@ export default async function (eleventyConfig) {
 
   // Images are pre-sized WebP (no build-time image step); the feed keeps its 3000px JPG and iOS its PNG touch icon.
   ['src/assets/fonts/', 'src/assets/transcripts/', 'src/assets/svg/directories/', 'src/assets/images/template/', 'src/assets/images/bios/'].forEach(path => eleventyConfig.addPassthroughCopy(path));
-  eleventyConfig.addPassthroughCopy({'src/assets/images/favicon/': '/', 'src/_headers': '_headers', 'src/_redirects': '_redirects'}); // Cloudflare reads _headers/_redirects from dist
+  eleventyConfig.addPassthroughCopy({'src/assets/images/favicon/': '/', 'src/_headers': '_headers', 'src/_redirects': '_redirects'}); // Cloudflare reads _headers/_redirects from _site
   // the curriculum guide PDF follows its page: dev always, production once meta.curriculumGuide.published is true
   if (curriculumGuide.published || process.env.ELEVENTY_ENV !== 'production') {
     eleventyConfig.addPassthroughCopy({'src/_materials/curriculum-guide/healing-the-sacred-curriculum-guide.pdf': curriculumGuide.pdf.slice(1)});
@@ -57,6 +57,6 @@ export default async function (eleventyConfig) {
 
   return {
     markdownTemplateEngine: 'njk',
-    dir: {output: 'dist', input: 'src', includes: '_includes', layouts: '_layouts'}
+    dir: {output: '_site', input: 'src', layouts: '_layouts'}
   };
 }
